@@ -950,3 +950,768 @@ p {
     transition-duration: 0.01ms !important;
   }
 }
+
+.button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.wardrobe-experience {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  border: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at 48% 45%, rgb(249 220 232 / 38%), transparent 48rem),
+    var(--cream);
+}
+
+body.wardrobe-open {
+  overflow: hidden;
+}
+
+.wardrobe-experience::backdrop {
+  background: rgb(70 30 49 / 74%);
+  backdrop-filter: blur(7px);
+}
+
+.wardrobe-experience[open] {
+  animation: experience-arrive 450ms ease-out both;
+}
+
+.experience-shell {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+}
+
+.experience-topbar {
+  display: flex;
+  min-height: 6rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0.9rem clamp(1.25rem, 4vw, 4rem);
+  border-bottom: 1px solid rgb(189 154 101 / 38%);
+  background: rgb(255 250 245 / 92%);
+}
+
+.experience-title .eyebrow {
+  margin-bottom: 0.15rem;
+  font-size: 0.65rem;
+}
+
+.experience-title h2 {
+  margin: 0;
+  color: var(--deep-rose);
+  font-family: var(--serif);
+  font-size: clamp(1.1rem, 2vw, 1.55rem);
+  font-weight: 500;
+}
+
+.experience-actions,
+.heart-progress,
+.heart-collection {
+  display: flex;
+  align-items: center;
+}
+
+.experience-actions {
+  gap: clamp(1rem, 2vw, 2rem);
+}
+
+.heart-progress {
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.heart-collection {
+  gap: 0.2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.heart-collection li {
+  display: grid;
+  width: 1rem;
+  height: 1rem;
+  place-items: center;
+  color: #d7c6c5;
+  transition:
+    color 250ms ease,
+    transform 250ms ease;
+}
+
+.heart-collection svg {
+  width: 100%;
+  height: 100%;
+  fill: transparent;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+
+.heart-collection li.is-collected {
+  color: var(--barbie-pink);
+  transform: scale(1.18);
+}
+
+.heart-collection li.is-collected svg {
+  fill: currentColor;
+}
+
+.heart-progress p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+}
+
+.return-button {
+  display: inline-flex;
+  min-height: 2.8rem;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid rgb(189 154 101 / 58%);
+  border-radius: 999px;
+  color: var(--deep-rose);
+  background: #fffaf5;
+  font: 600 0.75rem var(--sans);
+  cursor: pointer;
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.return-button:hover {
+  border-color: var(--barbie-pink);
+  background: #fff1f6;
+  transform: translateY(-2px);
+}
+
+.return-button:focus-visible,
+.wardrobe-item:focus-visible {
+  outline: 3px solid var(--barbie-pink);
+  outline-offset: 4px;
+}
+
+.experience-body {
+  display: grid;
+  width: min(100% - 3rem, 96rem);
+  flex: 1;
+  align-items: center;
+  grid-template-columns: minmax(0, 1.55fr) minmax(17rem, 0.55fr);
+  gap: clamp(1rem, 2.5vw, 2.5rem);
+  margin-inline: auto;
+  padding-block: 1.25rem 1.75rem;
+}
+
+.closet-stage {
+  position: relative;
+  height: clamp(29rem, 72svh, 48rem);
+  overflow: hidden;
+  border: 1px solid rgb(189 154 101 / 58%);
+  border-radius: 48% 48% 0.7rem 0.7rem / 18% 18% 0.7rem 0.7rem;
+  background:
+    radial-gradient(ellipse at 55% 40%, rgb(255 255 255 / 92%), transparent 45%),
+    linear-gradient(180deg, #f8e9ed 0%, #f3dbe2 76%, #e8c9d2 100%);
+  box-shadow:
+    inset 0 0 0 0.6rem rgb(255 250 245 / 45%),
+    0 1.2rem 3rem rgb(129 55 80 / 12%);
+  isolation: isolate;
+}
+
+.closet-stage::before,
+.closet-stage::after {
+  position: absolute;
+  z-index: -1;
+  content: "";
+  pointer-events: none;
+}
+
+.closet-stage::before {
+  inset: 5% 4% 5%;
+  border: 1px solid rgb(189 154 101 / 32%);
+  border-radius: 48% 48% 0.4rem 0.4rem / 20% 20% 0.4rem 0.4rem;
+}
+
+.closet-stage::after {
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 12%;
+  border-top: 1px solid rgb(189 154 101 / 48%);
+  background:
+    repeating-linear-gradient(90deg, transparent 0 5rem, rgb(189 154 101 / 14%) 5rem 5.1rem),
+    linear-gradient(#f0d7dc, #e5c4ce);
+}
+
+.stage-instruction {
+  position: absolute;
+  z-index: 5;
+  top: 0.9rem;
+  left: 50%;
+  width: max-content;
+  max-width: calc(100% - 2rem);
+  margin: 0;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid rgb(189 154 101 / 44%);
+  border-radius: 999px;
+  color: var(--deep-rose);
+  background: rgb(255 250 245 / 82%);
+  font-family: var(--serif);
+  font-size: 0.82rem;
+  font-style: italic;
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+.wardrobe-set {
+  position: absolute;
+  right: 1%;
+  bottom: 5%;
+  width: 83%;
+  aspect-ratio: 4 / 3;
+  perspective: 1300px;
+}
+
+.wardrobe-illustration,
+.wardrobe-items {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.wardrobe-illustration {
+  overflow: visible;
+  filter: drop-shadow(0.35rem 0.65rem 0.75rem rgb(84 47 51 / 19%));
+}
+
+.closet-door {
+  transform-box: fill-box;
+  transition: transform 950ms cubic-bezier(0.2, 0.72, 0.2, 1);
+}
+
+.closet-door-left {
+  transform-origin: left center;
+}
+
+.closet-door-right {
+  transform-origin: right center;
+}
+
+.wardrobe-set.is-open .closet-door-left {
+  transform: translateX(-88%) rotateY(-12deg);
+}
+
+.wardrobe-set.is-open .closet-door-right {
+  transform: translateX(88%) rotateY(12deg);
+}
+
+.wardrobe-items {
+  z-index: 2;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 350ms ease 350ms,
+    visibility 0s linear 700ms;
+}
+
+.wardrobe-set.is-open .wardrobe-items {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 350ms ease 250ms,
+    visibility 0s;
+}
+
+.wardrobe-item {
+  position: absolute;
+  display: grid;
+  width: clamp(4.4rem, 8.5vw, 7rem);
+  justify-items: center;
+  gap: 0.05rem;
+  padding: 0.25rem 0.25rem 0.35rem;
+  border: 1px solid transparent;
+  border-radius: 0.8rem;
+  color: var(--deep-rose);
+  background: rgb(255 250 245 / 78%);
+  box-shadow: 0 0.3rem 0.8rem rgb(83 52 54 / 11%);
+  font: 600 0.64rem/1.2 var(--sans);
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    background-color 180ms ease;
+}
+
+.wardrobe-item svg {
+  display: block;
+  width: 3.65rem;
+  height: 3.8rem;
+  overflow: visible;
+  filter: drop-shadow(0 0.2rem 0.18rem rgb(73 44 48 / 12%));
+  transition: transform 180ms ease;
+}
+
+.wardrobe-item:hover {
+  z-index: 2;
+  border-color: rgb(189 154 101 / 75%);
+  background: #fffaf5;
+  box-shadow: 0 0.65rem 1.1rem rgb(129 55 80 / 20%);
+  transform: translate(-50%, -58%) scale(1.04);
+}
+
+.wardrobe-item:hover svg {
+  transform: rotate(-3deg) scale(1.05);
+}
+
+.wardrobe-item:disabled {
+  cursor: wait;
+}
+
+.wardrobe-item:disabled:hover {
+  transform: translate(-50%, -50%);
+}
+
+.item-dress {
+  top: 34%;
+  left: 30%;
+}
+
+.item-handbag {
+  top: 54%;
+  left: 73%;
+}
+
+.item-heels {
+  top: 78%;
+  left: 30%;
+}
+
+.item-bow {
+  top: 30%;
+  left: 73%;
+}
+
+.item-jewelry {
+  top: 56%;
+  left: 50%;
+}
+
+.item-gift {
+  top: 78%;
+  left: 73%;
+}
+
+.fashion-doll {
+  position: absolute;
+  z-index: 4;
+  bottom: 7%;
+  left: 1%;
+  width: clamp(6.5rem, 14vw, 11rem);
+  aspect-ratio: 1 / 2;
+  opacity: 0;
+  pointer-events: none;
+  filter: drop-shadow(0.35rem 0.5rem 0.45rem rgb(88 50 68 / 20%));
+}
+
+.fashion-doll svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.wardrobe-experience.is-entering .fashion-doll {
+  animation: doll-walk 1.7s 150ms cubic-bezier(0.2, 0.72, 0.2, 1) forwards;
+}
+
+.wardrobe-experience.is-entering .leg-left {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  animation: leg-swing 350ms ease-in-out 4 alternate;
+}
+
+.wardrobe-experience.is-entering .leg-right {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  animation: leg-swing 350ms ease-in-out 350ms 4 alternate-reverse;
+}
+
+.room-glint {
+  position: absolute;
+  z-index: 3;
+  color: #b28a53;
+  animation: glint 3.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.glint-one {
+  top: 20%;
+  left: 18%;
+  font-size: 1.4rem;
+}
+
+.glint-two {
+  top: 31%;
+  right: 9%;
+  animation-delay: 1.5s;
+  font-size: 1rem;
+}
+
+.story-drawer {
+  position: relative;
+  display: flex;
+  min-height: 22rem;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border: 1px solid rgb(189 154 101 / 56%);
+  background:
+    linear-gradient(135deg, rgb(255 255 255 / 83%), rgb(255 247 244 / 95%)),
+    var(--cream);
+  box-shadow: 0 1rem 2.5rem rgb(129 55 80 / 10%);
+  text-align: center;
+}
+
+.story-drawer::before,
+.story-drawer::after {
+  position: absolute;
+  width: 0.6rem;
+  height: 0.6rem;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background: var(--cream);
+  content: "";
+}
+
+.story-drawer::before {
+  top: 0.55rem;
+  left: 0.55rem;
+}
+
+.story-drawer::after {
+  right: 0.55rem;
+  bottom: 0.55rem;
+}
+
+.story-welcome h2,
+.story-content h2 {
+  margin-bottom: 0.8rem;
+  color: var(--deep-rose);
+  font-family: var(--serif);
+  font-size: clamp(1.7rem, 2.6vw, 2.3rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.story-welcome > p:last-child,
+.story-content > p:not(.eyebrow) {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.drawer-ornament {
+  display: inline-grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  margin-bottom: 1rem;
+  border: 1px solid var(--gold-light);
+  border-radius: 50%;
+  color: var(--gold);
+  font-size: 1.3rem;
+}
+
+.story-content[hidden],
+.completion-reward[hidden],
+.secret-unlocked[hidden],
+.secret-locked[hidden] {
+  display: none;
+}
+
+.story-content:not([hidden]) {
+  animation: rise-in 360ms ease both;
+}
+
+.story-content .eyebrow {
+  margin-bottom: 0.55rem;
+  font-size: 0.64rem;
+}
+
+.completion-reward {
+  margin-top: 1.4rem;
+  padding: 1rem 0 0;
+  border-top: 1px solid var(--gold-light);
+  animation: rise-in 420ms ease both;
+}
+
+.completion-reward svg {
+  width: 2.4rem;
+  height: 2.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.completion-reward .eyebrow {
+  margin-bottom: 0.3rem;
+  font-size: 0.62rem;
+}
+
+.completion-reward p:last-child {
+  margin-bottom: 0;
+  color: var(--deep-rose);
+  font-family: var(--serif);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+@keyframes experience-arrive {
+  from {
+    opacity: 0;
+    transform: scale(0.99);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes doll-walk {
+  0% {
+    opacity: 0;
+    transform: translateX(-1.5rem);
+  }
+
+  12% {
+    opacity: 1;
+  }
+
+  48% {
+    transform: translateX(42%);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(82%);
+  }
+}
+
+@keyframes leg-swing {
+  from {
+    transform: rotate(-12deg);
+  }
+
+  to {
+    transform: rotate(12deg);
+  }
+}
+
+@keyframes glint {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.86);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@media (max-width: 900px) {
+  .experience-body {
+    grid-template-columns: minmax(0, 1.4fr) minmax(15rem, 0.6fr);
+    gap: 1rem;
+  }
+
+  .closet-stage {
+    height: clamp(27rem, 66svh, 42rem);
+  }
+
+  .wardrobe-set {
+    right: -3%;
+    width: 89%;
+  }
+
+  .item-dress {
+    top: 34%;
+    left: 30%;
+  }
+
+  .item-handbag {
+    top: 54%;
+    left: 73%;
+  }
+
+  .item-heels {
+    top: 78%;
+    left: 30%;
+  }
+
+  .item-bow {
+    top: 30%;
+    left: 73%;
+  }
+
+  .item-jewelry {
+    top: 56%;
+    left: 50%;
+  }
+
+  .item-gift {
+    top: 78%;
+    left: 73%;
+  }
+}
+
+@media (max-width: 680px) {
+  .experience-topbar {
+    min-height: auto;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    padding: 0.8rem 1rem;
+  }
+
+  .experience-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .experience-body {
+    width: min(100% - 1.5rem, 42rem);
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding-block: 1rem 1.5rem;
+  }
+
+  .closet-stage {
+    height: clamp(23rem, 54svh, 34rem);
+    min-height: 23rem;
+  }
+
+  .wardrobe-set {
+    right: -2%;
+    bottom: 4%;
+    width: 100%;
+  }
+
+  .fashion-doll {
+    bottom: 5%;
+    left: 0;
+    width: clamp(5rem, 19vw, 7.5rem);
+  }
+
+  .wardrobe-item {
+    width: clamp(3.6rem, 13vw, 5rem);
+    padding: 0.15rem;
+    border-radius: 0.6rem;
+    font-size: 0.55rem;
+  }
+
+  .wardrobe-item svg {
+    width: 2.65rem;
+    height: 2.9rem;
+  }
+
+  .item-dress {
+    top: 34%;
+    left: 28%;
+  }
+
+  .item-heels {
+    top: 77%;
+    left: 28%;
+  }
+
+  .item-handbag {
+    top: 54%;
+    left: 74%;
+  }
+
+  .item-bow {
+    top: 30%;
+    left: 74%;
+  }
+
+  .item-jewelry {
+    top: 56%;
+    left: 50%;
+  }
+
+  .item-gift {
+    top: 78%;
+    left: 74%;
+  }
+
+  .story-drawer {
+    min-height: 16rem;
+    padding: 1.75rem 1.5rem;
+  }
+}
+
+@media (max-width: 390px) {
+  .experience-title h2 {
+    font-size: 1rem;
+  }
+
+  .return-button {
+    min-height: 2.5rem;
+    padding-inline: 0.75rem;
+    font-size: 0.68rem;
+  }
+
+  .heart-progress p {
+    font-size: 0.58rem;
+  }
+
+  .closet-stage {
+    height: 23rem;
+  }
+
+  .wardrobe-item {
+    width: 3.55rem;
+    font-size: 0.5rem;
+  }
+
+  .wardrobe-item svg {
+    width: 2.4rem;
+    height: 2.55rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wardrobe-experience[open],
+  .wardrobe-experience.is-entering .fashion-doll,
+  .wardrobe-experience.is-entering .doll-leg,
+  .room-glint {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+  }
+
+  .closet-door,
+  .wardrobe-item,
+  .wardrobe-item svg {
+    transition-duration: 0.01ms;
+  }
+}
