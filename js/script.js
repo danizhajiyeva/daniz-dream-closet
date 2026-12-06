@@ -10,12 +10,47 @@ const storyPanels = [...document.querySelectorAll("[data-story-content]")];
 const itemButtons = [...document.querySelectorAll(".wardrobe-item")];
 const collectedHearts = [...document.querySelectorAll(".heart-collection li")];
 const completionReward = document.querySelector("#completionReward");
+const celebrationConfetti = document.querySelector("#celebrationConfetti");
 
 const discoveredStories = new Set();
 let openingTimeout;
+let celebrationTriggered = false;
+
+function prefersReducedMotion() {
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+function celebrateDiscovery() {
+  if (celebrationTriggered) {
+    return;
+  }
+
+  celebrationTriggered = true;
+  if (prefersReducedMotion()) {
+    return;
+  }
+
+  const colors = ["rose", "gold", "ivory", "berry"];
+  const pieces = Array.from({ length: 48 }, (_, index) => {
+    const piece = document.createElement("span");
+    const angle = Math.random() * Math.PI * 2;
+    const distance = 110 + Math.random() * 180;
+    piece.className = `confetti-piece confetti-piece--${colors[index % colors.length]}`;
+    piece.style.setProperty("--confetti-x", `${Math.cos(angle) * distance}px`);
+    piece.style.setProperty("--confetti-y", `${Math.sin(angle) * distance - 55}px`);
+    piece.style.setProperty("--confetti-turn", `${Math.random() * 720 - 360}deg`);
+    piece.style.setProperty("--confetti-delay", `${Math.random() * 220}ms`);
+    piece.style.setProperty("--confetti-duration", `${1400 + Math.random() * 700}ms`);
+    return piece;
+  });
+
+  celebrationConfetti.replaceChildren(...pieces);
+}
 
 function resetExperience() {
   window.clearTimeout(openingTimeout);
+  celebrationConfetti.replaceChildren();
+  celebrationTriggered = false;
   experience.classList.remove("is-entering");
   experience.classList.remove("is-welcomed");
   wardrobe.classList.remove("is-open");
@@ -32,6 +67,7 @@ function resetExperience() {
 
   collectedHearts.forEach((heart) => {
     heart.classList.remove("is-collected");
+    heart.classList.remove("is-collecting");
   });
 
   storyPanels.forEach((panel) => {
@@ -63,14 +99,14 @@ doll.addEventListener("animationend", (event) => {
   experience.classList.add("is-welcomed");
   stageInstruction.textContent = "The wardrobe is open. Choose a piece to discover its story.";
 
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reducedMotion = prefersReducedMotion();
   openingTimeout = window.setTimeout(() => {
     itemButtons.forEach((button) => {
       button.setAttribute("aria-disabled", "false");
       button.tabIndex = 0;
     });
     itemButtons[0].focus({ preventScroll: true });
-  }, reducedMotion ? 0 : 1200);
+  }, reducedMotion ? 0 : 1500);
 });
 
 itemButtons.forEach((button, index) => {
@@ -97,11 +133,15 @@ itemButtons.forEach((button, index) => {
     if (!discoveredStories.has(storyKey)) {
       discoveredStories.add(storyKey);
       collectedHearts[index].classList.add("is-collected");
+      if (!prefersReducedMotion()) {
+        collectedHearts[index].classList.add("is-collecting");
+      }
       storyCount.textContent = `${discoveredStories.size} of 6 stories discovered`;
     }
 
     if (discoveredStories.size === itemButtons.length) {
       completionReward.hidden = false;
+      celebrateDiscovery();
     }
   });
 });

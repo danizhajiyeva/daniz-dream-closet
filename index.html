@@ -176,6 +176,23 @@
                     <stop offset=".5" stop-color="#f4dfa8"/>
                     <stop offset="1" stop-color="#a77f48"/>
                   </linearGradient>
+                  <linearGradient id="mirrorGlass" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0" stop-color="#fffaf5"/>
+                    <stop offset=".38" stop-color="#f4e3e7"/>
+                    <stop offset=".72" stop-color="#d7bdc7"/>
+                    <stop offset="1" stop-color="#fff7ed"/>
+                  </linearGradient>
+                  <linearGradient id="closetSilk" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0" stop-color="#fff2ed"/>
+                    <stop offset=".42" stop-color="#e7b5c5"/>
+                    <stop offset=".72" stop-color="#c97794"/>
+                    <stop offset="1" stop-color="#f4d5dd"/>
+                  </linearGradient>
+                  <linearGradient id="closetIvory" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0" stop-color="#fffaf0"/>
+                    <stop offset=".55" stop-color="#ead8cf"/>
+                    <stop offset="1" stop-color="#c69e96"/>
+                  </linearGradient>
                   <filter id="cabinetShadow" x="-20%" y="-20%" width="140%" height="150%">
                     <feGaussianBlur in="SourceAlpha" stdDeviation="11"/>
                     <feOffset dy="12"/>
@@ -247,13 +264,102 @@
                   <path d="M155 625h650" stroke="#9f7866" stroke-width="5"/>
                 </g>
 
+                <g class="luxury-interior">
+                  <rect x="111" y="113" width="738" height="504" rx="5" fill="url(#closetGlow)"/>
+                  <path d="M123 130h714v470H123z" fill="none" stroke="#fffaf4" stroke-opacity=".72" stroke-width="3"/>
+                  <path d="M323 136v454M646 136v454" fill="none" stroke="#a97e76" stroke-opacity=".3" stroke-width="5"/>
+                  <path d="M331 137v450M638 137v450" fill="none" stroke="url(#goldTrim)" stroke-opacity=".66" stroke-width="2"/>
+                  <path d="M337 143h291v440H337zM655 143h176v440H655zM119 143h197v440H119z" fill="none" stroke="#bd9a65" stroke-opacity=".3" stroke-width="2"/>
+                  <path d="M350 151h264v31H350zM667 151h151v31H667z" fill="none" stroke="#bd9a65" stroke-opacity=".27" stroke-width="2"/>
+                  <path d="M353 160h260m57 0h145" stroke="#fffaf4" stroke-opacity=".7" stroke-width="3"/>
+
+                  <g class="full-length-mirror">
+                    <path d="M216 154c-49 0-78 35-78 84v234c0 48 29 77 78 77s78-29 78-77V238c0-49-29-84-78-84Z" fill="#9e7165" opacity=".24"/>
+                    <path d="M213 150c-47 0-73 34-73 81v233c0 45 26 75 73 75s73-30 73-75V231c0-47-26-81-73-81Z" fill="url(#goldTrim)" stroke="#987547" stroke-width="3"/>
+                    <path d="M213 160c-39 0-61 30-61 72v225c0 39 22 66 61 66s61-27 61-66V232c0-42-22-72-61-72Z" fill="url(#mirrorGlass)" stroke="#fff8ed" stroke-width="5"/>
+                    <path d="M171 229q12-43 36-49M164 447q8 39 29 52" fill="none" stroke="#fff" stroke-opacity=".72" stroke-width="8" stroke-linecap="round"/>
+                    <path d="M251 200q12 18 12 41v152" fill="none" stroke="#a8817a" stroke-opacity=".22" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M181 563h65" stroke="url(#goldTrim)" stroke-width="5" stroke-linecap="round"/>
+                    <circle cx="213" cy="151" r="8" fill="#fff5df" stroke="#a77f48" stroke-width="2"/>
+                  </g>
+
+                  <g class="closet-floral-wall">
+                    <path d="M304 157q-23 13-22 33t-17 25m17-24q-16-8-21-20m21 20q15-8 21-22m-16 46q-16 8-20 23m18-14q15-1 22-13M814 193q-22 8-22 25t-18 22m18-22q-16-7-20-18m20 18q13-8 19-20" fill="none" stroke="#bb8494" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M282 168q-12-17-22-6 5 13 22 11m-2 28q14-17 24-6-5 13-24 11m-7 26q-13-15-22-4 5 12 22 9m522-39q-13-15-22-4 4 12 22 9m-4-25q12-16 22-5-5 12-22 10" fill="#e9c2ce" fill-opacity=".72" stroke="#b77c8d" stroke-width="1.5"/>
+                    <g fill="#f3dfe4" stroke="#b77c8d" stroke-width="1.5">
+                      <circle cx="268" cy="168" r="5"/><circle cx="288" cy="195" r="5"/>
+                      <circle cx="256" cy="228" r="5"/><circle cx="792" cy="185" r="5"/>
+                    </g>
+                  </g>
+
+                  <g class="closet-ceiling-bow" stroke="#9f6678" stroke-width="2">
+                    <path d="M610 164q-26-23-37-4-8 17 29 25l9-10m4-1q25-23 36-4 8 17-29 25l-9-10" fill="url(#closetSilk)"/>
+                    <path d="M606 181q-13 22-19 35 15-2 25-18m8-17q13 22 19 35-15-2-25-18" fill="#d4869f"/>
+                    <path d="M604 172q10-8 20 0v15q-10 8-20 0z" fill="url(#goldTrim)"/>
+                    <path d="M582 162q10-7 18 3m17-2q11-10 21 0" fill="none" stroke="#fff5ef" stroke-width="2.5" stroke-linecap="round"/>
+                  </g>
+
+                  <g class="closet-clothing-rail">
+                    <path d="M344 192h283" stroke="#785c50" stroke-opacity=".25" stroke-width="12" stroke-linecap="round"/>
+                    <path d="M344 188h283" stroke="url(#goldTrim)" stroke-width="8" stroke-linecap="round"/>
+                    <path d="M345 184h282" stroke="#fff8e9" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M357 190v23m260-23v23" stroke="#9c765f" stroke-width="6" stroke-linecap="round"/>
+                    <g fill="none" stroke="#987858" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M404 192v17l-25 22h50l-25-22"/>
+                      <path d="M491 192v17l-25 22h50l-25-22"/>
+                      <path d="M572 192v17l-25 22h50l-25-22"/>
+                    </g>
+                    <path d="M429 232h51l9 17 19 12-8 18-13-5-7 104 20 35h-94l20-35-7-104-13 5-8-18 19-12z" fill="url(#closetIvory)" stroke="#a77b72" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="M438 240q17 17 34 0l-4 18h-26z" fill="#fffaf1" stroke="#d7b889" stroke-width="2"/>
+                    <path d="M436 282q19 10 38 0m-44 74q25 12 50 0m-56 17h62" fill="none" stroke="#fff" stroke-opacity=".78" stroke-width="3"/>
+                    <path d="M520 232h47l9 17 17 12-8 18-12-5-7 98 18 34h-82l18-34-7-98-12 5-8-18 17-12z" fill="url(#closetSilk)" stroke="#a96f83" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="M529 240q15 17 30 0l-4 18h-22z" fill="#f7e5df" stroke="#d5aa8b" stroke-width="2"/>
+                    <path d="M525 289q23 10 46 0m-51 68q28 10 56 0m-60 17h63" fill="none" stroke="#f8dce4" stroke-width="3"/>
+                    <path d="M416 417h172" stroke="url(#goldTrim)" stroke-width="5" stroke-linecap="round"/>
+                  </g>
+
+                  <g class="closet-shelves">
+                    <path d="M657 333h174v18H657z" fill="url(#shelfSurface)" stroke="#947052" stroke-width="3"/>
+                    <path d="M663 335h162M657 466h174v18H657zM663 468h162" fill="none" stroke="#fff5df" stroke-width="3"/>
+                    <path d="M336 568h294v20H336zM657 568h174v20H657z" fill="url(#shelfSurface)" stroke="#947052" stroke-width="3"/>
+                    <path d="M342 570h282m39 0h162" stroke="#fff5df" stroke-width="3"/>
+                    <path d="M345 588v19m282-19v19m36-19v19m162-19v19" stroke="#a77f68" stroke-width="6"/>
+                  </g>
+
+                  <g class="closet-folded-silks">
+                    <path d="M670 305q26-15 49 0l-3 20h-45z" fill="#e8c1ce" stroke="#aa7d83" stroke-width="2"/>
+                    <path d="M706 295q25-13 47 0l-3 30h-43z" fill="#f7e9dd" stroke="#bd9a65" stroke-width="2"/>
+                    <path d="M760 306q22-16 42 0l-3 19h-37z" fill="#d9b2c2" stroke="#aa7d83" stroke-width="2"/>
+                    <path d="M671 318h43m-6-13v16m49-12h38m-4-4v16" stroke="#fff8ee" stroke-opacity=".8" stroke-width="2"/>
+                    <path d="M667 438q25-14 47 0l-3 20h-42z" fill="#f5e5d7" stroke="#b39172" stroke-width="2"/>
+                    <path d="M720 432q25-15 48 0l-3 26h-43z" fill="#dbb7c8" stroke="#aa7d83" stroke-width="2"/>
+                    <path d="M773 439q23-14 45 0l-3 19h-40z" fill="#ead2b8" stroke="#b39172" stroke-width="2"/>
+                    <path d="M670 449h42m13-9v17m-3-17h39m11-1v18" stroke="#fff8ee" stroke-opacity=".8" stroke-width="2"/>
+                    <path d="M367 535q26-15 52 0l-3 22h-47z" fill="#f3e5d9" stroke="#b39172" stroke-width="2"/>
+                    <path d="M422 530q27-15 54 0l-3 27h-49z" fill="#dcb9c9" stroke="#aa7d83" stroke-width="2"/>
+                    <path d="M481 536q25-14 50 0l-3 21h-45z" fill="#ead6bc" stroke="#b39172" stroke-width="2"/>
+                    <path d="M370 546h45m13-11v20m-3-20h48m11-7v27" stroke="#fff8ee" stroke-opacity=".8" stroke-width="2"/>
+                  </g>
+
+                  <g class="closet-lighting" fill="#fff8df">
+                    <circle cx="384" cy="151" r="5"/><circle cx="489" cy="151" r="5"/><circle cx="594" cy="151" r="5"/>
+                    <path d="M370 147h28m77 0h28m77 0h28" stroke="#d5b978" stroke-width="2"/>
+                  </g>
+                </g>
+
                 <g class="closet-door closet-door-left">
                   <rect x="72" y="61" width="410" height="598" rx="12" fill="url(#doorPaint)" stroke="#9e7165" stroke-width="7"/>
                   <rect x="95" y="85" width="364" height="550" rx="8" fill="none" stroke="url(#goldTrim)" stroke-width="5"/>
                   <path d="M126 135q175-105 338 0v180q-170-82-338 0z" fill="none" stroke="#b58d71" stroke-width="4"/>
                   <path d="M126 363q175-70 338 0v222q-170-72-338 0z" fill="none" stroke="#b58d71" stroke-width="4"/>
                   <path d="M168 153q136-73 255 0M168 389q136-54 255 0" fill="none" stroke="#f7e7d6" stroke-width="4"/>
+                  <path d="M283 286q-26-18-36 0 10 15 36 8m0-8q26-18 36 0-10 15-36 8m-8 0q8 20 8 34 8-14 8-34" fill="none" stroke="#bd9a65" stroke-width="2.5" stroke-linecap="round"/>
+                  <circle cx="283" cy="294" r="4" fill="#fff5df" stroke="#a77f48" stroke-width="2"/>
+                  <circle cx="438" cy="356" r="17" fill="#bd9a65" opacity=".18"/>
                   <circle cx="438" cy="356" r="13" fill="url(#goldTrim)" stroke="#987547" stroke-width="3"/>
+                  <circle cx="438" cy="356" r="6" fill="#fff5df" stroke="#a77f48" stroke-width="2"/>
+                  <path d="M438 369v25m-7 0h14m-7 0v12" fill="none" stroke="#987547" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="438" cy="408" r="5" fill="url(#goldTrim)" stroke="#987547" stroke-width="2"/>
                   <path d="M165 101h220" stroke="#fff5e3" stroke-width="4" opacity=".8"/>
                 </g>
 
@@ -263,7 +369,13 @@
                   <path d="M526 135q163-105 338 0v180q-163-82-338 0z" fill="none" stroke="#b58d71" stroke-width="4"/>
                   <path d="M526 363q163-70 338 0v222q-163-72-338 0z" fill="none" stroke="#b58d71" stroke-width="4"/>
                   <path d="M569 153q119-73 255 0M569 389q119-54 255 0" fill="none" stroke="#f7e7d6" stroke-width="4"/>
+                  <path d="M704 286q-26-18-36 0 10 15 36 8m0-8q26-18 36 0-10 15-36 8m-8 0q8 20 8 34 8-14 8-34" fill="none" stroke="#bd9a65" stroke-width="2.5" stroke-linecap="round"/>
+                  <circle cx="704" cy="294" r="4" fill="#fff5df" stroke="#a77f48" stroke-width="2"/>
+                  <circle cx="522" cy="356" r="17" fill="#bd9a65" opacity=".18"/>
                   <circle cx="522" cy="356" r="13" fill="url(#goldTrim)" stroke="#987547" stroke-width="3"/>
+                  <circle cx="522" cy="356" r="6" fill="#fff5df" stroke="#a77f48" stroke-width="2"/>
+                  <path d="M522 369v25m-7 0h14m-7 0v12" fill="none" stroke="#987547" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="522" cy="408" r="5" fill="url(#goldTrim)" stroke="#987547" stroke-width="2"/>
                   <path d="M550 101h220" stroke="#fff5e3" stroke-width="4" opacity=".8"/>
                 </g>
 
@@ -275,65 +387,137 @@
 
               <div class="wardrobe-items" aria-label="Wardrobe items">
                 <button class="wardrobe-item item-dress" type="button" data-story="about" aria-label="Pink dress: About Me" aria-disabled="true" tabindex="-1">
-                  <svg viewBox="0 0 100 110" aria-hidden="true">
-                    <path d="M50 13V8q0-5 5-5M50 13 18 29l32-9 32 9z" fill="none" stroke="#b18648" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M37 13q13 10 26 0l7 16 17 13-9 12-10-7 12 49H20l12-49-10 7-9-12 17-13z" fill="#f02f78" stroke="#8f174f" stroke-width="3" stroke-linejoin="round"/>
-                    <path d="M39 14q11 11 22 0M31 49q19 9 38 0M31 91h39" fill="none" stroke="#ffd0e1" stroke-width="3"/>
-                    <path d="M50 28v58" stroke="#c51c61" stroke-width="2"/>
-                    <path d="m44 19 6 6 6-6" fill="#f4d18c" stroke="#9e703e" stroke-width="1.5"/>
+                  <svg viewBox="0 0 140 160" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="dressBodice" x1="0" x2="1" y1="0" y2="1">
+                        <stop stop-color="#f8dce4"/><stop offset=".42" stop-color="#d989a4"/><stop offset="1" stop-color="#8f4965"/>
+                      </linearGradient>
+                      <linearGradient id="dressSkirt" x1="0" x2="1" y1="0" y2="1">
+                        <stop stop-color="#f6c6d5"/><stop offset=".48" stop-color="#d46f91"/><stop offset="1" stop-color="#8d3c5a"/>
+                      </linearGradient>
+                    </defs>
+                    <ellipse cx="70" cy="151" rx="45" ry="5" fill="#603b4d" opacity=".18"/>
+                    <path d="M70 17v-6q0-7 7-7" fill="none" stroke="#b38a4f" stroke-width="3" stroke-linecap="round"/>
+                    <path d="m70 17-43 18 43-10 43 10z" fill="none" stroke="#b38a4f" stroke-width="3" stroke-linejoin="round"/>
+                    <path d="M53 23q17 13 34 0l10 23 19 13-9 14-14-8-7-28q-16 12-32 0l-7 28-14 8-9-14 19-13z" fill="url(#dressBodice)" stroke="#783c54" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="M56 27q14 15 28 0l-4 18H60z" fill="#fff5ef" stroke="#d3a2aa" stroke-width="2"/>
+                    <path d="M70 49v37M49 61q21 12 42 0" fill="none" stroke="#f9e3e5" stroke-opacity=".85" stroke-width="2"/>
+                    <path d="M46 83q24 11 48 0l30 56q-54 21-108 0z" fill="url(#dressSkirt)" stroke="#783c54" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="M35 119q35 17 70 0l8 17q-43 14-86 0z" fill="#e69ab0" stroke="#a75b78" stroke-width="2"/>
+                    <path d="M30 139q40-12 80 0m-68-42q27 13 54 0m-49 14q22 11 44 0" fill="none" stroke="#fbe8e9" stroke-opacity=".8" stroke-width="2.5"/>
+                    <path d="M57 77q-12-10-17 0 5 10 17 5m26-5q12-10 17 0-5 10-17 5" fill="#f4c7d4" stroke="#9f5570" stroke-width="2"/>
+                    <path d="M66 79q4-5 8 0v12q-4 5-8 0z" fill="url(#goldTrim)" stroke="#916941" stroke-width="1.5"/>
+                    <circle cx="70" cy="94" r="3" fill="#fff8df" stroke="#bd9a65" stroke-width="1.5"/>
                   </svg>
                   <span>Pink dress</span>
                 </button>
 
                 <button class="wardrobe-item item-handbag" type="button" data-story="projects" aria-label="Handbag: My Projects" aria-disabled="true" tabindex="-1">
-                  <svg viewBox="0 0 100 110" aria-hidden="true">
-                    <path d="M28 42q2-24 22-24t22 24" fill="none" stroke="#a26445" stroke-width="6" stroke-linecap="round"/>
-                    <path d="M17 42h66l7 52H10z" fill="#e87491" stroke="#87304d" stroke-width="3" stroke-linejoin="round"/>
-                    <path d="M17 51h66M31 43v8m38-8v8" stroke="#ffe8cb" stroke-width="3"/>
-                    <path d="M42 64h16v13H42z" fill="#f3d28d" stroke="#9d7442" stroke-width="2"/>
-                    <circle cx="50" cy="70" r="2.5" fill="#8a3853"/>
+                  <svg viewBox="0 0 140 150" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="bagLeather" x1="0" x2="1" y1="0" y2="1">
+                        <stop stop-color="#f4d4dc"/><stop offset=".48" stop-color="#d68ba1"/><stop offset="1" stop-color="#a85d78"/>
+                      </linearGradient>
+                    </defs>
+                    <ellipse cx="70" cy="140" rx="45" ry="5" fill="#603b4d" opacity=".2"/>
+                    <path d="M43 54V38q0-29 27-29t27 29v16" fill="none" stroke="#a67b4a" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M37 47h66l13 78H24z" fill="url(#bagLeather)" stroke="#763d55" stroke-width="3" stroke-linejoin="round"/>
+                    <path d="M32 57h76l7 57H25z" fill="none" stroke="#f5d6d7" stroke-width="2"/>
+                    <path d="M38 61q32 12 64 0" fill="none" stroke="#fff2ec" stroke-width="3"/>
+                    <path d="M35 52v9m70-9v9" stroke="#e9c986" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M59 75h22v25H59z" fill="url(#goldTrim)" stroke="#8b6942" stroke-width="2"/>
+                    <path d="M70 80v14m-5-7h10" stroke="#fff4d8" stroke-width="2"/>
+                    <path d="M43 112h54" stroke="#874960" stroke-width="2" opacity=".65"/>
+                    <circle cx="40" cy="118" r="2" fill="#f9e6d9"/><circle cx="100" cy="118" r="2" fill="#f9e6d9"/>
+                    <path d="M44 69v35m52-35v35" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
                   </svg>
                   <span>Handbag</span>
                 </button>
 
                 <button class="wardrobe-item item-heels" type="button" data-story="goals" aria-label="High heels: My Future Goals" aria-disabled="true" tabindex="-1">
-                  <svg viewBox="0 0 110 100" aria-hidden="true">
-                    <path d="M10 55q20 3 32-19l10-17 13 3-7 27 33 11q10 4 9 14H16q-10-5-6-19z" fill="#e92e77" stroke="#85244e" stroke-width="3" stroke-linejoin="round"/>
-                    <path d="M58 48q15 4 30 9" fill="none" stroke="#ffe0e8" stroke-width="3"/>
-                    <path d="M18 72h78M43 40l12 4" fill="none" stroke="#f3d18c" stroke-width="3"/>
-                    <path d="M76 62v17" stroke="#8c254b" stroke-width="4"/>
+                  <svg viewBox="0 0 170 125" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="heelSatin" x1="0" x2="1" y1="0" y2="1">
+                        <stop stop-color="#f7d8e0"/><stop offset=".42" stop-color="#d985a0"/><stop offset="1" stop-color="#87445e"/>
+                      </linearGradient>
+                    </defs>
+                    <ellipse cx="86" cy="116" rx="72" ry="5" fill="#603b4d" opacity=".2"/>
+                    <path d="M18 78q26 5 42-15l13-25 16 4-8 31 44 13q13 4 15 14H26q-13-6-8-22z" fill="url(#heelSatin)" stroke="#753a53" stroke-width="3" stroke-linejoin="round"/>
+                    <path d="M110 91 115 108h9l-1-18" fill="none" stroke="#98724b" stroke-width="4" stroke-linejoin="round"/>
+                    <path d="M23 97h111" stroke="#f4d7de" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M69 68q18 5 41 12" fill="none" stroke="#fff4ef" stroke-width="3"/>
+                    <path d="M54 66q10-14 20-29" fill="none" stroke="#e6c17c" stroke-width="3"/>
+                    <path d="M52 72q-17 0-21 10m35-17q11-8 18 0" fill="none" stroke="#f7e3e4" stroke-width="2"/>
+                    <path d="M39 46q18 5 29 0l-5 26H38z" fill="url(#heelSatin)" stroke="#8f4965" stroke-width="2"/>
+                    <path d="M49 51q8 6 15 0" fill="none" stroke="#fff5f0" stroke-width="2"/>
+                    <path d="M101 68q22 3 36 13l-2 17H89q-7-7-2-16z" fill="#d79aab" stroke="#753a53" stroke-width="2.5"/>
+                    <path d="M103 75q14 2 25 9" fill="none" stroke="#fff0eb" stroke-width="2"/>
+                    <path d="M119 94v13h7V96" fill="none" stroke="#98724b" stroke-width="3"/>
                   </svg>
                   <span>High heels</span>
                 </button>
 
                 <button class="wardrobe-item item-bow" type="button" data-story="hobbies" aria-label="Bow: My Hobbies &amp; Interests" aria-disabled="true" tabindex="-1">
-                  <svg viewBox="0 0 110 100" aria-hidden="true">
-                    <path d="M48 46 15 18Q6 13 8 26l7 42q2 11 13 5l27-19M62 46l33-28q9-5 7 8l-7 42q-2 11-13 5L55 54" fill="#f2548e" stroke="#922650" stroke-width="3" stroke-linejoin="round"/>
-                    <path d="m47 51-28 40q-6 9 5 7l33-32M63 51l28 40q6 9-5 7L53 66" fill="#d8246e" stroke="#922650" stroke-width="3" stroke-linejoin="round"/>
-                    <path d="M42 42q13-10 26 0v20q-13 10-26 0z" fill="#f3d18c" stroke="#9f7243" stroke-width="3"/>
+                  <svg viewBox="0 0 150 125" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="bowSatin" x1="0" x2="1" y1="0" y2="1">
+                        <stop stop-color="#f8dce4"/><stop offset=".38" stop-color="#dd91a8"/><stop offset=".72" stop-color="#b75e7c"/><stop offset="1" stop-color="#813e59"/>
+                      </linearGradient>
+                    </defs>
+                    <ellipse cx="75" cy="116" rx="54" ry="5" fill="#603b4d" opacity=".18"/>
+                    <path d="M68 55 27 20Q16 11 12 24l9 39q4 13 18 7l29-13m14-2 41-35q11-9 15 4l-9 39q-4 13-18 7L82 57" fill="url(#bowSatin)" stroke="#843e5a" stroke-width="3" stroke-linejoin="round"/>
+                    <path d="m66 61-30 47q-6 11 7 8l35-39m7-16 30 47q6 11-7 8L73 86" fill="url(#bowSatin)" stroke="#843e5a" stroke-width="3" stroke-linejoin="round"/>
+                    <path d="M23 25q9 18 22 25m60 0q13-8 25-24M43 98l23-26m40 26L84 72" fill="none" stroke="#fff1ed" stroke-opacity=".78" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M62 48q13-12 26 0v22q-13 12-26 0z" fill="url(#goldTrim)" stroke="#916941" stroke-width="2.5"/>
+                    <path d="M68 51q7 6 14 0m-14 13q7 6 14 0" fill="none" stroke="#fff5df" stroke-width="2"/>
+                    <circle cx="75" cy="59" r="4" fill="#fff8ed" stroke="#bd9a65" stroke-width="1.5"/>
                   </svg>
                   <span>Bow</span>
                 </button>
 
                 <button class="wardrobe-item item-jewelry" type="button" data-story="education" aria-label="Jewelry: My Education" aria-disabled="true" tabindex="-1">
-                  <svg viewBox="0 0 100 110" aria-hidden="true">
-                    <path d="M22 30q28 52 56 0" fill="none" stroke="#bf995d" stroke-width="4"/>
-                    <circle cx="22" cy="30" r="5" fill="#e4c47f"/>
-                    <circle cx="78" cy="30" r="5" fill="#e4c47f"/>
-                    <path d="m50 55 15 20-15 22-15-22z" fill="#f4d8e4" stroke="#b28c58" stroke-width="3"/>
-                    <path d="M50 55v42M35 75h30" fill="none" stroke="#b28c58" stroke-width="2"/>
-                    <circle cx="50" cy="44" r="6" fill="#d994b0" stroke="#a75b78" stroke-width="2"/>
+                  <svg viewBox="0 0 140 150" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="necklaceGold" x1="0" x2="1">
+                        <stop stop-color="#99703e"/><stop offset=".25" stop-color="#f8e1a5"/><stop offset=".52" stop-color="#c59b5d"/><stop offset=".78" stop-color="#fff0bf"/><stop offset="1" stop-color="#98703e"/>
+                      </linearGradient>
+                      <linearGradient id="necklaceGem" x1="0" x2="1" y1="0" y2="1">
+                        <stop stop-color="#f5dfe6"/><stop offset=".5" stop-color="#c87998"/><stop offset="1" stop-color="#7e3d59"/>
+                      </linearGradient>
+                    </defs>
+                    <path d="M18 24q52 100 104 0" fill="none" stroke="#7b5b40" stroke-opacity=".18" stroke-width="10" stroke-linecap="round"/>
+                    <path d="M18 20q52 100 104 0" fill="none" stroke="url(#necklaceGold)" stroke-width="5" stroke-linecap="round"/>
+                    <path d="M18 20q52 100 104 0" fill="none" stroke="#fff4d5" stroke-opacity=".8" stroke-width="1.5"/>
+                    <g fill="#fff9f0" stroke="#c8a86d" stroke-width="1">
+                      <circle cx="29" cy="43" r="4"/><circle cx="42" cy="62" r="4"/><circle cx="58" cy="75" r="4"/>
+                      <circle cx="82" cy="75" r="4"/><circle cx="98" cy="62" r="4"/><circle cx="111" cy="43" r="4"/>
+                    </g>
+                    <path d="m70 79 19 24-19 31-19-31z" fill="url(#necklaceGem)" stroke="url(#necklaceGold)" stroke-width="4" stroke-linejoin="round"/>
+                    <path d="m70 80 0 53m-18-30h36m-27-15 9 15 9-15" fill="none" stroke="#f8e9eb" stroke-opacity=".8" stroke-width="2"/>
+                    <path d="M63 77q7-12 14 0v9q-7 8-14 0z" fill="url(#necklaceGold)" stroke="#957044" stroke-width="2"/>
+                    <circle cx="70" cy="72" r="6" fill="#e5c27e" stroke="#99703e" stroke-width="2"/>
+                    <circle cx="70" cy="102" r="3" fill="#fff8ef"/>
                   </svg>
                   <span>Jewelry</span>
                 </button>
 
                 <button class="wardrobe-item item-gift" type="button" data-story="facts" aria-label="Gift box: Fun Facts About Me" aria-disabled="true" tabindex="-1">
-                  <svg viewBox="0 0 110 105" aria-hidden="true">
-                    <path d="M18 43h74v51H18z" fill="#eb72a1" stroke="#87304d" stroke-width="3"/>
-                    <path d="M13 33h84v16H13z" fill="#dc3478" stroke="#87304d" stroke-width="3"/>
-                    <path d="M49 34h13v60H49z" fill="#f3d18c" stroke="#a57e48" stroke-width="2"/>
-                    <path d="M54 33Q26 29 30 14q3-12 16-3 7 5 10 22M57 33q27-4 23-19-3-12-16-3-7 5-10 22" fill="#f0a2bd" stroke="#87304d" stroke-width="3"/>
-                    <path d="M23 60h64M23 72h64" stroke="#ffd8e4" stroke-width="2" opacity=".9"/>
+                  <svg viewBox="0 0 140 140" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="giftPaper" x1="0" x2="1" y1="0" y2="1">
+                        <stop stop-color="#f7dce4"/><stop offset=".48" stop-color="#d987a1"/><stop offset="1" stop-color="#a95170"/>
+                      </linearGradient>
+                    </defs>
+                    <ellipse cx="70" cy="132" rx="48" ry="5" fill="#603b4d" opacity=".2"/>
+                    <path d="M23 54h94v69H23z" fill="url(#giftPaper)" stroke="#783d57" stroke-width="3"/>
+                    <path d="M16 43h108v22H16z" fill="#d99aae" stroke="#783d57" stroke-width="3"/>
+                    <path d="M63 44h14v79H63z" fill="url(#goldTrim)" stroke="#947043" stroke-width="2"/>
+                    <path d="M23 78h94M27 116h86" stroke="#f8e6e8" stroke-opacity=".8" stroke-width="2"/>
+                    <path d="M70 43Q37 39 40 19q3-16 19-8 9 5 13 31m0 1q33-4 30-24-3-16-19-8-9 5-13 31" fill="url(#giftPaper)" stroke="#783d57" stroke-width="3" stroke-linejoin="round"/>
+                    <path d="M45 17q10 16 23 22m28-22Q86 33 73 39" fill="none" stroke="#fff1ee" stroke-opacity=".9" stroke-width="3"/>
+                    <path d="M61 35q9-8 18 0v17q-9 8-18 0z" fill="url(#goldTrim)" stroke="#947043" stroke-width="2"/>
+                    <circle cx="70" cy="43" r="4" fill="#fff8df"/>
+                    <path d="M30 70v41m80-41v41" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
                   </svg>
                   <span>Gift box</span>
                 </button>
@@ -341,82 +525,102 @@
             </div>
 
             <div class="fashion-doll" id="fashionDoll" role="img" aria-label="Illustrated fashion doll walking toward the wardrobe">
-              <svg viewBox="0 0 220 380" aria-hidden="true">
+              <svg class="fashion-illustration" viewBox="0 0 260 500" aria-hidden="true">
                 <defs>
-                  <linearGradient id="dollSkin" x1="0" x2="1">
-                    <stop offset="0" stop-color="#dcae98"/>
-                    <stop offset=".42" stop-color="#f5d4c2"/>
-                    <stop offset=".72" stop-color="#f8dfcf"/>
-                    <stop offset="1" stop-color="#d8a38e"/>
+                  <linearGradient id="dollSkinLustre" x1="0" x2="1" y1="0" y2="1">
+                    <stop stop-color="#c88e7e"/><stop offset=".38" stop-color="#f1cbb8"/><stop offset=".72" stop-color="#f6ddca"/><stop offset="1" stop-color="#bd8176"/>
                   </linearGradient>
-                  <linearGradient id="dollDress" x1="0" x2="1" y1="0" y2="1">
-                    <stop offset="0" stop-color="#ff9fc2"/>
-                    <stop offset=".38" stop-color="#e94d8c"/>
-                    <stop offset=".72" stop-color="#cf3777"/>
-                    <stop offset="1" stop-color="#8f2857"/>
+                  <linearGradient id="dollChestnut" x1="0" x2="1" y1="0" y2="1">
+                    <stop stop-color="#2f2023"/><stop offset=".28" stop-color="#57363a"/><stop offset=".58" stop-color="#80564c"/><stop offset=".8" stop-color="#4c3032"/><stop offset="1" stop-color="#241c22"/>
                   </linearGradient>
-                  <linearGradient id="dollHair" x1="0" x2="1">
-                    <stop offset="0" stop-color="#38262f"/>
-                    <stop offset=".35" stop-color="#704452"/>
-                    <stop offset=".62" stop-color="#976471"/>
-                    <stop offset="1" stop-color="#3e2935"/>
+                  <linearGradient id="dollRoseSilk" x1="0" x2="1" y1="0" y2="1">
+                    <stop stop-color="#f7dce5"/><stop offset=".32" stop-color="#e5a5bb"/><stop offset=".68" stop-color="#bb607f"/><stop offset="1" stop-color="#793b59"/>
                   </linearGradient>
-                  <linearGradient id="dollGold" x1="0" x2="1">
-                    <stop offset="0" stop-color="#a7793e"/>
-                    <stop offset=".5" stop-color="#f3d795"/>
-                    <stop offset="1" stop-color="#a7793e"/>
+                  <linearGradient id="dollTulle" x1="0" x2="1" y1="0" y2="1">
+                    <stop stop-color="#f9e1e7"/><stop offset=".5" stop-color="#d98ea8"/><stop offset="1" stop-color="#9b4e6d"/>
                   </linearGradient>
+                  <linearGradient id="dollGoldTrim" x1="0" x2="1">
+                    <stop stop-color="#927044"/><stop offset=".45" stop-color="#f6dfa6"/><stop offset=".72" stop-color="#c39b60"/><stop offset="1" stop-color="#8d6940"/>
+                  </linearGradient>
+                  <filter id="dollSilhouetteShadow" x="-35%" y="-20%" width="170%" height="150%">
+                    <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+                    <feOffset dx="2" dy="4"/>
+                    <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+                    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+                  </filter>
                 </defs>
-                <ellipse cx="111" cy="367" rx="49" ry="9" fill="#74485f" opacity=".2"/>
 
-                <path class="doll-hair" d="M70 77Q48 34 77 17q31-20 66 2 31 20 18 73l-9 77q-3 31-20 40l-61-8q-17-22-11-58z" fill="url(#dollHair)"/>
-                <path d="M70 68q-7 58-19 97-5 18 5 38 14-12 18-34l8-76m78-23q10 43 2 89-4 22-18 33 4-36-2-66z" fill="url(#dollHair)"/>
-                <ellipse cx="108" cy="61" rx="34" ry="42" fill="url(#dollSkin)" stroke="#a16f64" stroke-width="2"/>
-                <path d="M74 57Q72 20 104 18q35-2 40 38-17-15-29-24-15 17-41 25z" fill="url(#dollHair)"/>
-                <path d="M77 45q13-25 34-24m8 3q17 4 23 22" fill="none" stroke="#d4a0a2" stroke-width="3" opacity=".7"/>
-                <path d="M83 63q7-6 14-1m19 0q7-5 14 1" fill="none" stroke="#503642" stroke-width="3" stroke-linecap="round"/>
-                <ellipse cx="91" cy="64" rx="2.2" ry="3" fill="#42303a"/>
-                <ellipse cx="123" cy="64" rx="2.2" ry="3" fill="#42303a"/>
-                <path d="m91 57 7-2m24 0 7 2" stroke="#65424e" stroke-width="2" stroke-linecap="round"/>
-                <path d="M106 68q-3 8 2 9" fill="none" stroke="#bd8779" stroke-width="1.8" stroke-linecap="round"/>
-                <path d="M101 84q8 5 16-1" fill="none" stroke="#a84f67" stroke-width="2" stroke-linecap="round"/>
-                <path d="M83 76q7 5 13 2m25 0q6 3 12-2" fill="none" stroke="#e9a1a1" stroke-width="5" opacity=".3"/>
-                <circle cx="73" cy="84" r="4" fill="url(#dollGold)"/>
-                <circle cx="143" cy="84" r="4" fill="url(#dollGold)"/>
+                <ellipse cx="128" cy="489" rx="54" ry="8" fill="#513247" opacity=".22"/>
+                <g filter="url(#dollSilhouetteShadow)">
+                  <path d="M91 102Q62 65 78 35 97 4 137 16q51 12 56 65 2 31-10 63l12 107q15 59-15 99l-36-18-45 21q-32-37-22-95l13-112z" fill="url(#dollChestnut)"/>
+                  <path d="M80 91Q52 146 59 223l-8 74q0 44 31 69l19-25-10-85 12-105zm105-4q28 52 21 128l13 89q-2 40-30 65l-22-20 11-82-9-103z" fill="url(#dollChestnut)"/>
+                  <path d="M101 395q-8 33-4 73l15 5 13-7-2-69m34-2q8 34 5 71l-15 5-13-7 1-69" fill="url(#dollSkinLustre)" stroke="#a76d66" stroke-width="2"/>
+                  <path d="M99 462q14 2 26-3l1 14q-15 7-38 4 0-9 11-15m48-3q-14 2-26-3l-1 14q15 7 38 4 0-9-11-15" fill="#733d58" stroke="#523145" stroke-width="2"/>
+                  <path d="M87 169q-19 29-20 63-1 14 12 18l14-10 17-44m60-27q21 10 33 31 8 14 4 25-4 12-17 8l-17-18-22-20" fill="url(#dollSkinLustre)" stroke="#a76d66" stroke-width="2"/>
+                  <path d="M79 239q9 8 18 6m92-25q-7 9-15 9" fill="none" stroke="#f9e4d7" stroke-width="3" stroke-linecap="round"/>
 
-                <path d="M98 101h20l8 27-18 15-18-15z" fill="url(#dollSkin)"/>
-                <path d="M79 121q29-13 57 0l22 48-15 28q-34 13-70 0l-15-28z" fill="url(#dollDress)" stroke="#8f2857" stroke-width="2"/>
-                <path d="M80 123q12 18 28 14 15 1 26-15" fill="none" stroke="#ffe0e8" stroke-width="5" stroke-linecap="round"/>
-                <path d="M91 122q17 15 34 0l-4 17h-27z" fill="#fff0eb" opacity=".85"/>
-                <path d="M104 141v52m-18-40q19 9 39 0" fill="none" stroke="#ffc2d5" stroke-width="2.5" opacity=".8"/>
-                <path d="M91 139q17 10 33 0" fill="none" stroke="url(#dollGold)" stroke-width="3"/>
-                <path d="M104 148q7 6 14 0v9q-7 7-14 0z" fill="#f3d694" stroke="#a97a40" stroke-width="1.5"/>
-                <circle cx="111" cy="154" r="2.6" fill="#fff6dc"/>
+                  <path d="M92 164q34-18 72 0l21 71q-56 26-112 0z" fill="url(#dollRoseSilk)" stroke="#783d57" stroke-width="2.5"/>
+                  <path d="M96 167q30 22 64 0l-5 27h-54z" fill="#fff2ec" stroke="#c38e98" stroke-width="2"/>
+                  <path d="M98 193q28 14 56 0l7 46q-34 13-68 0z" fill="url(#dollRoseSilk)" stroke="#8d4a63" stroke-width="2"/>
+                  <path d="M106 198v35m40-35v35m-39-17q20 8 39 0" fill="none" stroke="#f9e7e8" stroke-opacity=".78" stroke-width="2"/>
+                  <path d="M91 231q37 17 74 0" fill="none" stroke="url(#dollGoldTrim)" stroke-width="5"/>
+                  <path d="M116 230q12-12 24 0l-3 16-9 8-10-8z" fill="#d891a8" stroke="#8d4a63" stroke-width="2"/>
+                  <path d="M127 233q-17-15-22-3-2 8 18 12m6-9q17-15 22-3 2 8-18 12" fill="#f2c8d4" stroke="#9c5a73" stroke-width="2"/>
+                  <circle cx="129" cy="241" r="4" fill="url(#dollGoldTrim)"/>
 
-                <path class="doll-arm doll-arm-left" d="m74 132-22 41q-6 12 5 17 9 4 15-7l23-34" fill="url(#dollSkin)" stroke="#b67c70" stroke-width="2"/>
-                <path class="doll-arm doll-arm-right" d="m140 132 22 37q7 12-4 19-9 5-16-6l-24-33" fill="url(#dollSkin)" stroke="#b67c70" stroke-width="2"/>
-                <path d="M54 185q6 5 14 4m86-2q6-5 11-9" fill="none" stroke="#f2d6c6" stroke-width="3" stroke-linecap="round"/>
-                <circle cx="67" cy="190" r="3" fill="url(#dollGold)"/>
-                <circle cx="153" cy="187" r="3" fill="url(#dollGold)"/>
+                  <path d="M83 236q45 18 91 0l38 181q-80 29-164 0z" fill="url(#dollTulle)" stroke="#783d57" stroke-width="2.5" stroke-linejoin="round"/>
+                  <path d="M89 261q39 18 78 0m-73 28q34 15 68 0m-62 29q29 14 58 0m-52 28q24 12 48 0m-44 27q20 10 40 0" fill="none" stroke="#f9e6e9" stroke-opacity=".8" stroke-width="3"/>
+                  <path d="M77 300q51 26 103 0m-97 60q46 22 92 0" fill="none" stroke="#c87896" stroke-opacity=".65" stroke-width="2"/>
+                  <path d="M87 418q43 14 86 0l19 17q-60 24-124 0z" fill="#f0c4d2" stroke="url(#dollGoldTrim)" stroke-width="3"/>
+                  <path d="M98 422q28 8 56 0m-48 6q20 6 40 0" fill="none" stroke="#fff5ee" stroke-opacity=".85" stroke-width="2"/>
 
-                <path d="M72 194q39 15 77 0l19 66q-46 22-99 0z" fill="url(#dollDress)" stroke="#8f2857" stroke-width="2"/>
-                <path d="M76 207q35 13 69 0m-74 19q39 14 78 0m-81 19q43 14 84 0m-87 18q46 14 91 0" fill="none" stroke="#ffb5ce" stroke-width="3" opacity=".86"/>
-                <path d="M83 203q21 12 43 0" fill="none" stroke="#fff0e8" stroke-width="2"/>
-                <path d="M76 258q39 13 75 0" fill="none" stroke="url(#dollGold)" stroke-width="4"/>
-                <path class="doll-leg leg-left" d="M91 264 86 323q-1 13 10 14 11 1 14-12l7-59" fill="url(#dollSkin)" stroke="#b67c70" stroke-width="2"/>
-                <path class="doll-leg leg-right" d="m127 264 8 59q2 13-9 14-11 1-14-12l-2-59" fill="url(#dollSkin)" stroke="#b67c70" stroke-width="2"/>
-                <path d="m88 319 20 2-1 13H71q0-9 17-15z" fill="#d84c83" stroke="#8f2857" stroke-width="2"/>
-                <path d="m130 319-20-2 1 15h36q0-9-17-13z" fill="#d84c83" stroke="#8f2857" stroke-width="2"/>
-                <path d="M84 329h20m20 0h19" stroke="url(#dollGold)" stroke-width="2"/>
-                <path d="M103 106q8 13 17 0" fill="none" stroke="url(#dollGold)" stroke-width="4"/>
-                <circle cx="111" cy="113" r="4" fill="#fff2d6" stroke="#ad814f" stroke-width="2"/>
-                <path d="M83 98q27 13 53-1" fill="none" stroke="#bc8b5a" stroke-width="1.5" opacity=".6"/>
+                  <path d="M96 69q2-43 43-46 43 1 48 43 3 40-10 70-12 24-39 24-28 0-40-26-12-29-2-65z" fill="url(#dollSkinLustre)" stroke="#9f695f" stroke-width="2"/>
+                  <path d="M83 88Q73 35 111 19q44-19 74 14 17 19 5 58-8-20-21-35-16 20-40 23-25 3-46 24z" fill="url(#dollChestnut)"/>
+                  <path d="M88 60q11-31 34-35m19 0q24 7 35 31" fill="none" stroke="#bf9276" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+                  <path d="M94 61q-17 46-9 101 4 30 25 43-8-44 0-81m81-56q20 49 12 103-5 25-23 39 5-40-2-81" fill="url(#dollChestnut)"/>
+                  <path d="M98 83q11-8 22-1m28 0q11-8 22 1" fill="none" stroke="#50333b" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M102 91q8-11 17 0v14q-8 11-17 0zm48 0q8-11 17 0v14q-8 11-17 0z" fill="#fff8ef" stroke="#69434a" stroke-width="1.5"/>
+                  <ellipse cx="111" cy="98" rx="3.3" ry="5.2" fill="#4a3035"/><ellipse cx="159" cy="98" rx="3.3" ry="5.2" fill="#4a3035"/>
+                  <circle cx="112" cy="96" r="1.2" fill="#fff"/><circle cx="160" cy="96" r="1.2" fill="#fff"/>
+                  <path d="m100 80 17-5m30 0 18 5" stroke="#573840" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M133 102q-5 13 2 16" fill="none" stroke="#b97f70" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M121 128q12 8 25-1" fill="none" stroke="#984b61" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M103 117q8 7 16 3m29 0q9 4 17-3" fill="none" stroke="#d98b91" stroke-width="6" stroke-linecap="round" opacity=".34"/>
+                  <path d="M108 153h42l7 17-28 18-28-18z" fill="url(#dollSkinLustre)"/>
+                  <path d="M96 164q32 13 65 0" fill="none" stroke="#c28c76" stroke-opacity=".55" stroke-width="2"/>
+                  <circle cx="91" cy="113" r="5" fill="#ead1d0" stroke="url(#dollGoldTrim)" stroke-width="2"/>
+                  <circle cx="178" cy="113" r="5" fill="#ead1d0" stroke="url(#dollGoldTrim)" stroke-width="2"/>
+                  <path d="M101 174q27 23 55 0" fill="none" stroke="url(#dollGoldTrim)" stroke-width="3"/>
+                  <circle cx="129" cy="188" r="5" fill="#fff7ec" stroke="#b8955b" stroke-width="2"/>
+                  <path d="M124 235q5 14 10 0" fill="none" stroke="url(#dollGoldTrim)" stroke-width="3"/>
+                  <path d="M115 226q14 7 28 0" fill="none" stroke="#fff4e7" stroke-width="2"/>
+                  <path d="M81 209q-10 12-8 25m116-11q7 11 3 20" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"/>
+                </g>
+
+                <g class="doll-arm doll-arm-right">
+                  <path d="M164 177q20-25 38-43 10-7 17 1 4 5-3 13l-25 37q-8 13-22 18z" fill="url(#dollSkinLustre)" stroke="#a76d66" stroke-width="2"/>
+                  <path d="M199 140q8-14 18-13 6 1 4 7l-7 12m-13-2q6-15 14-15 7 1 3 8l-5 12" fill="url(#dollSkinLustre)" stroke="#a76d66" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M182 173q7 7 14 5" fill="none" stroke="#fff0e5" stroke-width="3"/>
+                  <path d="M168 184q8 7 15 4" fill="none" stroke="url(#dollGoldTrim)" stroke-width="3"/>
+                </g>
+                <g class="doll-arm">
+                  <path d="M96 178q-21 25-25 51-2 12 8 16 10 1 15-11l20-42" fill="url(#dollSkinLustre)" stroke="#a76d66" stroke-width="2"/>
+                  <path d="M76 238q-5 12 3 16 7 2 11-9" fill="url(#dollSkinLustre)" stroke="#a76d66" stroke-width="1.5"/>
+                  <path d="M82 187q8 8 15 6" fill="none" stroke="url(#dollGoldTrim)" stroke-width="3"/>
+                </g>
+                <path class="doll-leg leg-left" d="M111 429q-3 22-2 42m35-43q3 21 1 43" fill="none" stroke="url(#dollSkinLustre)" stroke-width="12" stroke-linecap="round"/>
+                <path class="doll-leg leg-right" d="M151 428q5 25 3 44" fill="none" stroke="url(#dollSkinLustre)" stroke-width="12" stroke-linecap="round"/>
+                <path d="M100 475q15 7 29-1l4 10q-16 8-37 1zm45 0q14 7 27 1l4 10q-17 7-35 0z" fill="#884963" stroke="#533247" stroke-width="2"/>
+                <path d="M103 479h20m28 0h19" stroke="url(#dollGoldTrim)" stroke-width="2"/>
+                <path d="M119 26q11-13 24 0l-3 11h-18z" fill="url(#dollRoseSilk)" stroke="#8d4a63" stroke-width="2"/>
+                <path d="M124 29q6-5 12 0" fill="none" stroke="#fff4ee" stroke-width="2"/>
               </svg>
             </div>
 
             <span class="room-glint glint-one" aria-hidden="true">✧</span>
             <span class="room-glint glint-two" aria-hidden="true">✦</span>
             <span class="room-glint glint-three" aria-hidden="true">✧</span>
+            <div class="celebration-confetti" id="celebrationConfetti" aria-hidden="true"></div>
           </section>
 
           <aside class="story-drawer" aria-label="Wardrobe stories" aria-live="polite" aria-atomic="true">
