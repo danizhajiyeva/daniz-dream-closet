@@ -1,0 +1,69 @@
+/* Basic shared styles. The visual design can be expanded in a later phase. */
+
+:root {
+  color-scheme: light;
+  font-family: Arial, sans-serif;
+  color: #382b32;
+  background-color: #fff9fc;
+}
+
+body {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  line-height: 1.6;
+}
+
+.site-header,
+.site-footer {
+  padding: 1rem 0;
+  border-bottom: 1px solid #e8cbd8;
+}
+
+.site-footer {
+  margin-top: 3rem;
+  border-top: 1px solid #e8cbd8;
+  border-bottom: 0;
+}
+
+.site-brand {
+  color: #8d3159;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.tagline {
+  margin: 0.25rem 0 1rem;
+}
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: #8d3159;
+}
+
+a[aria-current="page"] {
+  font-weight: bold;
+}
+
+main {
+  padding-top: 1rem;
+}
+
+.image-placeholder {
+  display: grid;
+  min-height: 10rem;
+  place-items: center;
+  padding: 1rem;
+  border: 1px dashed #c985a4;
+  background-color: #fcebf3;
+  text-align: center;
+}
