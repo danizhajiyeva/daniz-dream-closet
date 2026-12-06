@@ -2,42 +2,65 @@
 
 **Every outfit tells a story.**
 
-A personal portfolio for the SITE 1101 course, built with HTML, CSS, and
-vanilla JavaScript.
+A personal portfolio for the SITE 1101 course, made with HTML, CSS, and
+vanilla JavaScript. The site combines Daniz's personal introduction and
+photographs with an illustrated fairytale entrance, an interactive wardrobe,
+and project galleries.
 
 ## Pages
 
-- **Home** (`index.html`): An illustrated dressing-room welcome and a
-  full-screen interactive wardrobe experience, with Daniz's introduction and
-  profile photograph.
-- **About** (`about.html`): Daniz's introduction and a photo placeholder.
-- **Projects** (`projects.html`): Three project sections with individual photo
-  galleries and placeholders for descriptions and links.
+- **Home** (`index.html`): Daniz's introduction and profile photo, a fairytale
+  castle entrance, and the interactive wardrobe.
+- **About** (`about.html`): Daniz's personal story and profile photo.
+- **Projects** (`projects.html`): Three projects with Daniz's descriptions,
+  project photographs, interactive galleries, and YouTube video links:
+  - Construction of Logic Gates
+  - Hour of Code
+  - Robotics
 
-## Interactive wardrobe
+## Interactive features
 
-Select **Enter My Dream Closet** to open the dressing room. The illustrated doll
-walks over, the wardrobe doors open, and each illustrated item reveals Daniz's
-story about her interests, education, projects, goals, or fun facts. Discover
-all six items to collect the hearts and unlock the reward. Use **Return to
-homepage** or press Escape to leave; enter again to start a fresh exploration.
+- The Home page buttons open the wardrobe experience.
+- Six illustrated fashion items reveal six personal stories.
+- Each discovered story collects a heart. Discovering all six reveals the
+  completion message and a confetti celebration.
+- Project galleries have previous/next controls, photo counters, and an
+  enlarged-photo lightbox. The lightbox can be closed with its close button or
+  the Escape key.
+- Animations respect the user's reduced-motion preference.
 
-## Project files
+## Project structure
 
-- `css/style.css` contains the shared color palette, typography, responsive
-  layouts, and animations.
-- `js/script.js` controls the wardrobe opening, story selection, collected
-  hearts, and surprise reward.
-- `js/gallery.js` controls the project photo galleries and enlarged-photo
-  lightbox.
-- The wardrobe and item artwork is original inline SVG in `index.html`.
-- `images/` contains the supplied profile and project photographs.
+```text
+.
+├── .gitignore
+├── index.html
+├── about.html
+├── projects.html
+├── css/
+│   └── style.css
+├── js/
+│   ├── gallery.js
+│   └── script.js
+└── images/
+    ├── .gitkeep
+    ├── daniz.photo2.jpg
+    ├── project1-1.jpg
+    ├── project1-2.jpg
+    ├── project2-1.jpg
+    ├── project2-2.jpg
+    ├── project2-3.jpg
+    ├── project3-1.jpg
+    └── project3-2.jpg
+```
 
-## View the website
+The wardrobe and decorative illustrations use original inline SVG. `script.js`
+controls the wardrobe, stories, hearts, and reward; `gallery.js` controls the
+project galleries and lightbox. `style.css` contains the shared design,
+responsive layouts, and animations.
 
-Open `index.html` in a browser. Use the navigation bar to visit the About and
-Projects pages.
+## View locally
 
-The project descriptions and links are placeholders for Daniz to complete
-later. The heading fonts load from Google Fonts when an internet connection is
-available; local serif and sans-serif fonts are used as fallbacks.
+Open `index.html` in a browser. Use the navigation links to visit the About and
+Projects pages. Google Fonts load when online; the stylesheet includes local
+font fallbacks.

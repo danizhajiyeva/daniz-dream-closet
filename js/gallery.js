@@ -51,6 +51,18 @@ lightboxClose.addEventListener("click", () => {
   lightbox.close();
 });
 
+lightbox.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    event.preventDefault();
+    lightbox.close();
+  }
+});
+
+lightbox.addEventListener("cancel", (event) => {
+  event.preventDefault();
+  lightbox.close();
+});
+
 lightbox.addEventListener("close", () => {
   lastGalleryOpener?.focus();
 });

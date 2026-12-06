@@ -28,6 +28,7 @@ body {
   isolation: isolate;
   min-width: 320px;
   min-height: 100vh;
+  overflow-x: clip;
   margin: 0;
   color: var(--ink);
   background:
@@ -184,6 +185,7 @@ a:focus-visible {
 
 .site-brand {
   display: inline-flex;
+  max-width: 100%;
   align-items: center;
   gap: 0.85rem;
   text-decoration: none;
@@ -228,6 +230,7 @@ a:focus-visible {
 
 .brand-copy {
   display: grid;
+  min-width: 0;
   line-height: 1.25;
 }
 
@@ -1524,6 +1527,16 @@ p {
   }
 }
 
+@media (max-width: 820px) {
+  .about-page .page-main::before {
+    left: 0.1rem;
+  }
+
+  .about-page .page-main::after {
+    right: 0.1rem;
+  }
+}
+
 @media (max-width: 760px) {
   .projects-botanical {
     width: clamp(3.2rem, 12vw, 5rem);
@@ -1557,14 +1570,6 @@ p {
     width: 2.4rem;
   }
 
-  .about-page .page-main::before {
-    left: 0.1rem;
-  }
-
-  .about-page .page-main::after {
-    right: 0.1rem;
-  }
-
   .site-header {
     min-height: auto;
     flex-direction: column;
@@ -1574,10 +1579,22 @@ p {
   }
 
   .site-brand {
+    min-width: 0;
+    max-width: 100%;
     justify-content: center;
   }
 
+  .brand-copy {
+    max-width: calc(100vw - 6rem);
+  }
+
+  .brand-name,
+  .tagline {
+    overflow-wrap: anywhere;
+  }
+
   .navigation {
+    max-width: 100%;
     justify-content: center;
     gap: clamp(1rem, 7vw, 2rem);
   }
@@ -1595,9 +1612,15 @@ p {
 
   .hero-copy {
     max-width: 38rem;
+    width: 100%;
     min-width: 0;
     margin-inline: auto;
     text-align: center;
+  }
+
+  .page-intro {
+    width: 100%;
+    min-width: 0;
   }
 
   .hero h1 {
@@ -1614,8 +1637,15 @@ p {
   }
 
   .about-layout {
+    min-width: 0;
     grid-template-columns: 1fr;
     gap: 2rem;
+  }
+
+  .about-copy,
+  .portrait-placeholder,
+  .project-card {
+    min-width: 0;
   }
 
   .project-grid {
@@ -1635,6 +1665,33 @@ p {
     width: min(100% - 2rem, 80rem);
   }
 
+  .site-brand,
+  .hero-copy,
+  .page-intro,
+  .about-layout,
+  .project-grid,
+  .project-card {
+    min-width: 0;
+  }
+
+  .site-brand {
+    gap: 0.6rem;
+  }
+
+  .site-footer {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navigation {
+    column-gap: clamp(0.65rem, 5vw, 1.3rem);
+  }
+
+  .navigation a {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+  }
+
   .brand-name {
     font-size: 1.05rem;
   }
@@ -1650,15 +1707,18 @@ p {
 
   .hero h1,
   .page-intro h1 {
-    font-size: clamp(2.8rem, 13vw, 4rem);
+    max-width: 100%;
+    font-size: clamp(2rem, 8.4vw, 2.8rem);
+    overflow-wrap: anywhere;
   }
 
   .hero h1 {
-    font-size: clamp(2.35rem, 10.4vw, 3.5rem);
+    font-size: clamp(2rem, 8.4vw, 2.8rem);
   }
 
   .hero-description {
     font-size: 0.94rem;
+    overflow-wrap: anywhere;
   }
 
   .room-scene {
@@ -1673,6 +1733,11 @@ p {
 
   .project-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-card h2,
+  .project-card .project-description {
+    overflow-wrap: anywhere;
   }
 
   .project-gallery {
@@ -2610,8 +2675,13 @@ body.wardrobe-open {
     padding: 0.8rem 1rem;
   }
 
+  .experience-title {
+    min-width: 0;
+  }
+
   .experience-actions {
     width: 100%;
+    min-width: 0;
     justify-content: space-between;
   }
 
@@ -2628,7 +2698,7 @@ body.wardrobe-open {
   }
 
   .wardrobe-set {
-    right: -2%;
+    right: 0;
     bottom: 4%;
     width: 100%;
   }
@@ -2667,6 +2737,14 @@ body.wardrobe-open {
     font-size: 1rem;
   }
 
+  .experience-topbar {
+    padding-inline: 0.65rem;
+  }
+
+  .experience-actions {
+    gap: 0.5rem;
+  }
+
   .return-button {
     min-height: 2.5rem;
     padding-inline: 0.75rem;
@@ -2679,6 +2757,19 @@ body.wardrobe-open {
 
   .closet-stage {
     height: 23rem;
+  }
+
+  .wardrobe-item {
+    width: 4rem;
+  }
+
+  .wardrobe-item svg {
+    width: 3.85rem;
+    height: 3.85rem;
+  }
+
+  .wardrobe-item span {
+    max-width: 3.5rem;
   }
 }
 
