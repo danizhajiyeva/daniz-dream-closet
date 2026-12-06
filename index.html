@@ -33,8 +33,7 @@
           <p class="eyebrow"><span aria-hidden="true">✦</span> A personal portfolio</p>
           <h1 id="welcome-heading">A little <em>closet</em><br>full of stories.</h1>
           <p class="hero-description">
-            Welcome to my corner of the world: a collection of the ideas,
-            interests, and projects that make my story mine.
+            Heyy, I’m Daniz! I am a creative and curious Aquarius who tries to become better and learn new things every day. 🤪
           </p>
           <button class="button button-primary" id="enterCloset" type="button" aria-haspopup="dialog" aria-controls="wardrobeExperience">
             Enter My Dream Closet
@@ -90,6 +89,17 @@
           Choose a piece from the wardrobe to discover a different part of my
           story. Collect all six hearts to reveal a little surprise.
         </p>
+      </section>
+
+      <section class="home-profile" aria-labelledby="home-profile-heading">
+        <p class="eyebrow">A little portrait</p>
+        <h2 id="home-profile-heading">A photo of me</h2>
+        <div class="portrait-placeholder" role="img" aria-label="Placeholder for Daniz's profile photograph">
+          <span class="portrait-frame">
+            <span class="portrait-mark" aria-hidden="true">D</span>
+            <span>Profile photograph placeholder</span>
+          </span>
+        </div>
       </section>
     </main>
 
@@ -276,7 +286,7 @@
                   <span>Pink dress</span>
                 </button>
 
-                <button class="wardrobe-item item-handbag" type="button" data-story="education" aria-label="Handbag: Education" aria-disabled="true" tabindex="-1">
+                <button class="wardrobe-item item-handbag" type="button" data-story="projects" aria-label="Handbag: My Projects" aria-disabled="true" tabindex="-1">
                   <svg viewBox="0 0 100 110" aria-hidden="true">
                     <path d="M28 42q2-24 22-24t22 24" fill="none" stroke="#a26445" stroke-width="6" stroke-linecap="round"/>
                     <path d="M17 42h66l7 52H10z" fill="#e87491" stroke="#87304d" stroke-width="3" stroke-linejoin="round"/>
@@ -287,7 +297,7 @@
                   <span>Handbag</span>
                 </button>
 
-                <button class="wardrobe-item item-heels" type="button" data-story="projects" aria-label="High heels: My Projects" aria-disabled="true" tabindex="-1">
+                <button class="wardrobe-item item-heels" type="button" data-story="goals" aria-label="High heels: My Future Goals" aria-disabled="true" tabindex="-1">
                   <svg viewBox="0 0 110 100" aria-hidden="true">
                     <path d="M10 55q20 3 32-19l10-17 13 3-7 27 33 11q10 4 9 14H16q-10-5-6-19z" fill="#e92e77" stroke="#85244e" stroke-width="3" stroke-linejoin="round"/>
                     <path d="M58 48q15 4 30 9" fill="none" stroke="#ffe0e8" stroke-width="3"/>
@@ -297,7 +307,7 @@
                   <span>High heels</span>
                 </button>
 
-                <button class="wardrobe-item item-bow" type="button" data-story="hobbies" aria-label="Bow: Hobbies and Interests" aria-disabled="true" tabindex="-1">
+                <button class="wardrobe-item item-bow" type="button" data-story="hobbies" aria-label="Bow: My Hobbies and Interests" aria-disabled="true" tabindex="-1">
                   <svg viewBox="0 0 110 100" aria-hidden="true">
                     <path d="M48 46 15 18Q6 13 8 26l7 42q2 11 13 5l27-19M62 46l33-28q9-5 7 8l-7 42q-2 11-13 5L55 54" fill="#f2548e" stroke="#922650" stroke-width="3" stroke-linejoin="round"/>
                     <path d="m47 51-28 40q-6 9 5 7l33-32M63 51l28 40q6 9-5 7L53 66" fill="#d8246e" stroke="#922650" stroke-width="3" stroke-linejoin="round"/>
@@ -306,7 +316,7 @@
                   <span>Bow</span>
                 </button>
 
-                <button class="wardrobe-item item-jewelry" type="button" data-story="achievements" aria-label="Jewelry: Achievements" aria-disabled="true" tabindex="-1">
+                <button class="wardrobe-item item-jewelry" type="button" data-story="education" aria-label="Jewelry: My Education" aria-disabled="true" tabindex="-1">
                   <svg viewBox="0 0 100 110" aria-hidden="true">
                     <path d="M22 30q28 52 56 0" fill="none" stroke="#bf995d" stroke-width="4"/>
                     <circle cx="22" cy="30" r="5" fill="#e4c47f"/>
@@ -318,7 +328,7 @@
                   <span>Jewelry</span>
                 </button>
 
-                <button class="wardrobe-item item-gift" type="button" data-story="secret" aria-label="Gift box: Secret Surprise" aria-disabled="true" tabindex="-1">
+                <button class="wardrobe-item item-gift" type="button" data-story="facts" aria-label="Gift box: Fun Facts About Me" aria-disabled="true" tabindex="-1">
                   <svg viewBox="0 0 110 105" aria-hidden="true">
                     <path d="M18 43h74v51H18z" fill="#eb72a1" stroke="#87304d" stroke-width="3"/>
                     <path d="M13 33h84v16H13z" fill="#dc3478" stroke="#87304d" stroke-width="3"/>
@@ -421,33 +431,36 @@
             <section class="story-content" id="story-about" data-story-content="about" aria-labelledby="story-about-heading" tabindex="-1" hidden>
               <p class="eyebrow">The person behind the closet</p>
               <h2 id="story-about-heading">About Me</h2>
-              <p>Add your introduction here: who you are, what you enjoy, and what makes your story yours.</p>
+              <p>Heyy, I’m Daniz! I am a creative and curious Aquarius who tries to become better and learn new things every day. 🤪</p>
+            </section>
+            <section class="story-content" id="story-hobbies" data-story-content="hobbies" aria-labelledby="story-hobbies-heading" tabindex="-1" hidden>
+              <p class="eyebrow">The things I love</p>
+              <h2 id="story-hobbies-heading">My Hobbies &amp; Interests</h2>
+              <p>I like solving Sudoku puzzles, scrolling through TikTok, and watching Orkun Işıtmak’s videos on YouTube. 🫶🏼</p>
             </section>
             <section class="story-content" id="story-education" data-story-content="education" aria-labelledby="story-education-heading" tabindex="-1" hidden>
               <p class="eyebrow">The path so far</p>
-              <h2 id="story-education-heading">Education</h2>
-              <p>Add your school, course, subjects, or other education details here.</p>
+              <h2 id="story-education-heading">My Education</h2>
+              <p>Currently, I am studying Electrical and Electronics Engineering at ADA University because I want to design interesting electronic projects and understand the logic behind how things are built and function. 🦾</p>
             </section>
             <section class="story-content" id="story-projects" data-story-content="projects" aria-labelledby="story-projects-heading" tabindex="-1" hidden>
               <p class="eyebrow">Made with imagination</p>
               <h2 id="story-projects-heading">My Projects</h2>
-              <p>Share a project you have worked on, what you created, and what you learned.</p>
+              <p>Project 1 (Construction of Logic Gates), Project 2 (Hour of Code), and Project 3 (Robotics). 🤖</p>
+              <a class="button button-primary story-action" href="projects.html">
+                Explore My Projects
+                <span aria-hidden="true">↗</span>
+              </a>
             </section>
-            <section class="story-content" id="story-hobbies" data-story-content="hobbies" aria-labelledby="story-hobbies-heading" tabindex="-1" hidden>
-              <p class="eyebrow">The things I love</p>
-              <h2 id="story-hobbies-heading">Hobbies and Interests</h2>
-              <p>Add a few hobbies, interests, or creative activities you enjoy.</p>
+            <section class="story-content" id="story-goals" data-story-content="goals" aria-labelledby="story-goals-heading" tabindex="-1" hidden>
+              <p class="eyebrow">Looking ahead</p>
+              <h2 id="story-goals-heading">My Future Goals</h2>
+              <p>I want to travel more often and learn about the cultures of different countries, learn how to code, and play the guitar. 🎸</p>
             </section>
-            <section class="story-content" id="story-achievements" data-story-content="achievements" aria-labelledby="story-achievements-heading" tabindex="-1" hidden>
-              <p class="eyebrow">Moments to celebrate</p>
-              <h2 id="story-achievements-heading">Achievements</h2>
-              <p>Share achievements or milestones that you are proud of.</p>
-            </section>
-            <section class="story-content" id="story-secret" data-story-content="secret" aria-labelledby="story-secret-heading" tabindex="-1" hidden>
-              <p class="eyebrow">A little surprise</p>
-              <h2 id="story-secret-heading">Secret Surprise</h2>
-              <p class="secret-locked">Discover all six wardrobe stories to unlock this surprise.</p>
-              <p class="secret-unlocked" hidden>Surprise unlocked! Add a personal note, image, or treat for your visitors here.</p>
+            <section class="story-content" id="story-facts" data-story-content="facts" aria-labelledby="story-facts-heading" tabindex="-1" hidden>
+              <p class="eyebrow">Little things about me</p>
+              <h2 id="story-facts-heading">Fun Facts About Me</h2>
+              <p>I like listening to music while doing colorful makeup in front of the mirror, as well as playing with bugs or small animals that I find around me. Additionally, I enjoy eating McDonald's and following Pamela Reif’s Pilates videos at home. 😝💃🏼</p>
             </section>
 
             <div class="completion-reward" id="completionReward" hidden>

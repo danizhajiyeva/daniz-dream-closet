@@ -10,8 +10,6 @@ const storyPanels = [...document.querySelectorAll("[data-story-content]")];
 const itemButtons = [...document.querySelectorAll(".wardrobe-item")];
 const collectedHearts = [...document.querySelectorAll(".heart-collection li")];
 const completionReward = document.querySelector("#completionReward");
-const lockedSurprise = document.querySelector(".secret-locked");
-const unlockedSurprise = document.querySelector(".secret-unlocked");
 
 const discoveredStories = new Set();
 let openingTimeout;
@@ -25,8 +23,6 @@ function resetExperience() {
   storyCount.textContent = "0 of 6 stories discovered";
   storyWelcome.hidden = false;
   completionReward.hidden = true;
-  lockedSurprise.hidden = false;
-  unlockedSurprise.hidden = true;
   discoveredStories.clear();
 
   itemButtons.forEach((button) => {
@@ -106,8 +102,6 @@ itemButtons.forEach((button, index) => {
 
     if (discoveredStories.size === itemButtons.length) {
       completionReward.hidden = false;
-      lockedSurprise.hidden = true;
-      unlockedSurprise.hidden = false;
     }
   });
 });

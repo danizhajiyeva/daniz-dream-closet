@@ -12,7 +12,7 @@
   --gold: #bd9a65;
   --gold-light: #ead9b9;
   --serif: "Playfair Display", Georgia, serif;
-  --sans: "DM Sans", Arial, sans-serif;
+  --sans: "DM Sans", Arial, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
 }
 
 * {
@@ -586,6 +586,24 @@ p {
   color: var(--muted);
 }
 
+.home-profile {
+  width: min(100% - 3rem, 28rem);
+  margin: 0 auto 6rem;
+  text-align: center;
+}
+
+.home-profile h2 {
+  margin-bottom: 1.5rem;
+  color: var(--deep-rose);
+  font-family: var(--serif);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 500;
+}
+
+.home-profile .portrait-placeholder {
+  min-height: 24rem;
+}
+
 .site-footer {
   display: flex;
   min-height: 5.5rem;
@@ -731,7 +749,7 @@ p {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(1.5rem, 4vw, 3rem);
 }
 
@@ -768,6 +786,12 @@ p {
     linear-gradient(145deg, #f8eddf, #eed9d4);
 }
 
+.project-image-gold {
+  background:
+    radial-gradient(ellipse at center, rgb(255 255 255 / 70%), transparent 55%),
+    linear-gradient(145deg, #f7e8d1, #eccbd4);
+}
+
 .project-card .eyebrow {
   margin-bottom: 0.5rem;
 }
@@ -777,10 +801,18 @@ p {
   font-size: 1.65rem;
 }
 
-.project-card > p:last-child {
-  margin-bottom: 0;
+.project-card .project-placeholder {
+  margin-bottom: 1rem;
   color: var(--muted);
   font-size: 0.92rem;
+}
+
+.project-card .project-link-placeholder {
+  margin-bottom: 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgb(189 154 101 / 30%);
+  color: var(--deep-rose);
+  font-size: 0.82rem;
 }
 
 @keyframes rise-in {
@@ -867,6 +899,10 @@ p {
   .about-layout {
     grid-template-columns: 1fr;
     gap: 2rem;
+  }
+
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .portrait-placeholder {
@@ -1428,9 +1464,11 @@ body.wardrobe-open {
 .story-drawer {
   position: relative;
   display: flex;
+  height: auto;
   min-height: 22rem;
   flex-direction: column;
   justify-content: center;
+  overflow: visible;
   padding: clamp(1.5rem, 3vw, 2.5rem);
   border: 1px solid rgb(189 154 101 / 56%);
   background:
@@ -1475,7 +1513,18 @@ body.wardrobe-open {
 .story-content > p:not(.eyebrow) {
   margin-bottom: 0;
   color: var(--muted);
-  font-size: 0.9rem;
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.story-action {
+  max-width: 100%;
+  margin-top: 1.2rem;
+  justify-content: center;
+  text-align: center;
+  white-space: normal;
 }
 
 .drawer-ornament {
@@ -1491,9 +1540,7 @@ body.wardrobe-open {
 }
 
 .story-content[hidden],
-.completion-reward[hidden],
-.secret-unlocked[hidden],
-.secret-locked[hidden] {
+.completion-reward[hidden] {
   display: none;
 }
 

@@ -8,19 +8,19 @@ vanilla JavaScript.
 ## Pages
 
 - **Home** (`index.html`): An illustrated dressing-room welcome and a
-  full-screen interactive wardrobe experience.
-- **About** (`about.html`): Placeholder sections for a personal introduction
-  and photo.
-- **Projects** (`projects.html`): Placeholder cards for project descriptions
-  and images.
+  full-screen interactive wardrobe experience, with Daniz's introduction and
+  a profile-photo placeholder.
+- **About** (`about.html`): Daniz's introduction and a photo placeholder.
+- **Projects** (`projects.html`): Three project sections with placeholders for
+  descriptions, photographs, and links.
 
 ## Interactive wardrobe
 
 Select **Enter My Dream Closet** to open the dressing room. The illustrated doll
-walks over, the wardrobe doors open, and each illustrated item reveals a
-placeholder story. Discover all six items to collect the hearts and unlock the
-surprise. Use **Return to homepage** or press Escape to leave; enter again to
-start a fresh exploration.
+walks over, the wardrobe doors open, and each illustrated item reveals Daniz's
+story about her interests, education, projects, goals, or fun facts. Discover
+all six items to collect the hearts and unlock the reward. Use **Return to
+homepage** or press Escape to leave; enter again to start a fresh exploration.
 
 ## Project files
 
@@ -36,7 +36,6 @@ start a fresh exploration.
 Open `index.html` in a browser. Use the navigation bar to visit the About and
 Projects pages.
 
-The current pages use placeholder copy and CSS illustrations. Replace them
-with personal content and images as the project develops. The heading fonts
-load from Google Fonts when an internet connection is available; local serif
-and sans-serif fonts are used as fallbacks.
+The project descriptions, links, and photographs are placeholders for Daniz to
+complete later. The heading fonts load from Google Fonts when an internet
+connection is available; local serif and sans-serif fonts are used as fallbacks.
