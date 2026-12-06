@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
   </head>
-  <body>
+  <body class="home-page">
     <header class="site-header">
       <a class="site-brand" href="index.html" aria-label="Daniz's Dream Closet home">
         <span class="brand-mark" aria-hidden="true">D</span>
@@ -35,43 +35,347 @@
           <p class="hero-description">
             Heyy, I’m Daniz! I am a creative and curious Aquarius who tries to become better and learn new things every day. 🤪
           </p>
-          <button class="button button-primary" id="enterCloset" type="button" aria-haspopup="dialog" aria-controls="wardrobeExperience">
-            Enter My Dream Closet
-            <span aria-hidden="true">↗</span>
+          <button class="button button-primary dream-world-button" id="enterCloset" type="button" aria-haspopup="dialog" aria-controls="wardrobeExperience">
+            Enter My Dream World
+            <span class="button-sparkle" aria-hidden="true">✨</span>
           </button>
           <p class="hero-note">Made with love for SITE 1101</p>
         </div>
 
-        <div class="room-scene" aria-label="A preview of the dream closet">
+        <div class="room-scene">
+          <svg class="hero-botanical hero-botanical--left" viewBox="0 0 120 270" aria-hidden="true" focusable="false">
+            <path d="M22 266C50 229 12 203 35 169S44 116 38 87 58 37 82 7" fill="none" stroke="#71896f" stroke-width="4" stroke-linecap="round"/>
+            <path d="M26 234C6 223 4 208 14 207c13 0 21 12 17 25Zm14-47c-3-18 7-28 15-21 7 10 2 21-15 26Zm-5-54c-19-12-18-26-8-27 13 1 18 13 11 29Zm10-55c-4-17 6-27 14-20 6 10 1 21-14 25Zm22-45C67 17 75 7 82 12c5 8 1 16-10 21Z" fill="#9eaa8b" stroke="#6f876d" stroke-width="1.5"/>
+            <g transform="translate(34 169)" stroke="#a8647d" stroke-width="1.5" stroke-linejoin="round">
+              <path d="M0 0C-14-8-9-21 1-14 4-27 18-21 12-9 27-4 20 11 8 9 2 23-12 16-8 6-22 2-18-12-6-9Z" fill="#d989a2"/>
+              <path d="M-5 0C0-8 10-6 9 1 8 7 2 8-2 3 4 4 6-2 2-3 0-3-2-1-1 1" fill="none" stroke="#f8dce2" stroke-width="2.5"/>
+              <circle cx="2" cy="0" r="2" fill="#d4aa68" stroke="none"/>
+            </g>
+            <g transform="translate(69 49) scale(.78)" stroke="#a8647d" stroke-width="1.5" stroke-linejoin="round">
+              <path d="M0 0C-14-8-9-21 1-14 4-27 18-21 12-9 27-4 20 11 8 9 2 23-12 16-8 6-22 2-18-12-6-9Z" fill="#e5a1b7"/>
+              <path d="M-5 0C0-8 10-6 9 1 8 7 2 8-2 3 4 4 6-2 2-3 0-3-2-1-1 1" fill="none" stroke="#fff0e8" stroke-width="2.5"/>
+              <circle cx="2" cy="0" r="2" fill="#d4aa68" stroke="none"/>
+            </g>
+          </svg>
+          <svg class="hero-botanical hero-botanical--right" viewBox="0 0 120 270" aria-hidden="true" focusable="false">
+            <path d="M22 266C50 229 12 203 35 169S44 116 38 87 58 37 82 7" fill="none" stroke="#71896f" stroke-width="4" stroke-linecap="round"/>
+            <path d="M26 234C6 223 4 208 14 207c13 0 21 12 17 25Zm14-47c-3-18 7-28 15-21 7 10 2 21-15 26Zm-5-54c-19-12-18-26-8-27 13 1 18 13 11 29Zm10-55c-4-17 6-27 14-20 6 10 1 21-14 25Zm22-45C67 17 75 7 82 12c5 8 1 16-10 21Z" fill="#9eaa8b" stroke="#6f876d" stroke-width="1.5"/>
+            <g transform="translate(34 169)" stroke="#a8647d" stroke-width="1.5" stroke-linejoin="round">
+              <path d="M0 0C-14-8-9-21 1-14 4-27 18-21 12-9 27-4 20 11 8 9 2 23-12 16-8 6-22 2-18-12-6-9Z" fill="#d989a2"/>
+              <path d="M-5 0C0-8 10-6 9 1 8 7 2 8-2 3 4 4 6-2 2-3 0-3-2-1-1 1" fill="none" stroke="#f8dce2" stroke-width="2.5"/>
+              <circle cx="2" cy="0" r="2" fill="#d4aa68" stroke="none"/>
+            </g>
+            <g transform="translate(69 49) scale(.78)" stroke="#a8647d" stroke-width="1.5" stroke-linejoin="round">
+              <path d="M0 0C-14-8-9-21 1-14 4-27 18-21 12-9 27-4 20 11 8 9 2 23-12 16-8 6-22 2-18-12-6-9Z" fill="#e5a1b7"/>
+              <path d="M-5 0C0-8 10-6 9 1 8 7 2 8-2 3 4 4 6-2 2-3 0-3-2-1-1 1" fill="none" stroke="#fff0e8" stroke-width="2.5"/>
+              <circle cx="2" cy="0" r="2" fill="#d4aa68" stroke="none"/>
+            </g>
+          </svg>
+          <svg class="castle-illustration" viewBox="0 0 900 760" role="img" aria-labelledby="castleTitle castleDescription">
+            <title id="castleTitle">Daniz's fairytale castle</title>
+            <desc id="castleDescription">A pastel pink castle with golden towers, rose gardens, butterflies, and a pathway to its double entrance.</desc>
+            <defs>
+              <linearGradient id="castleSky" x1="0" x2="0" y1="0" y2="1">
+                <stop stop-color="#dfd8f0"/>
+                <stop offset=".48" stop-color="#fae9ee"/>
+                <stop offset="1" stop-color="#fff5e9"/>
+              </linearGradient>
+              <radialGradient id="castleAura">
+                <stop stop-color="#fffef3" stop-opacity=".96"/>
+                <stop offset=".5" stop-color="#f8dced" stop-opacity=".5"/>
+                <stop offset="1" stop-color="#dfd4ee" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="castleStone" x1="0" x2="1" y1="0" y2="1">
+                <stop stop-color="#fff5ee"/>
+                <stop offset=".42" stop-color="#f1cbd2"/>
+                <stop offset=".78" stop-color="#d994aa"/>
+                <stop offset="1" stop-color="#f5d9d7"/>
+              </linearGradient>
+              <linearGradient id="castleLightStone" x1="0" x2="1" y1="0" y2="1">
+                <stop stop-color="#fff9f0"/>
+                <stop offset=".56" stop-color="#f6dbe0"/>
+                <stop offset="1" stop-color="#d98ea6"/>
+              </linearGradient>
+              <linearGradient id="castleRoof" x1="0" x2="1" y1="0" y2="1">
+                <stop stop-color="#eeb4ca"/>
+                <stop offset=".48" stop-color="#c77899"/>
+                <stop offset="1" stop-color="#895578"/>
+              </linearGradient>
+              <linearGradient id="castleGold" x1="0" x2="1">
+                <stop stop-color="#9d7544"/>
+                <stop offset=".34" stop-color="#f5dfa4"/>
+                <stop offset=".7" stop-color="#c29a5a"/>
+                <stop offset="1" stop-color="#fff0c1"/>
+              </linearGradient>
+              <linearGradient id="castleDoorPaint" x1="0" x2="1" y1="0" y2="1">
+                <stop stop-color="#f8d5df"/>
+                <stop offset=".56" stop-color="#ce809c"/>
+                <stop offset="1" stop-color="#9c5e7d"/>
+              </linearGradient>
+              <linearGradient id="castleWindow" x1="0" x2="0" y1="0" y2="1">
+                <stop stop-color="#fff8d9"/>
+                <stop offset=".5" stop-color="#f6d8d1"/>
+                <stop offset="1" stop-color="#b58db4"/>
+              </linearGradient>
+              <linearGradient id="castlePath" x1="0" x2="1" y1="0" y2="1">
+                <stop stop-color="#fff1d9"/>
+                <stop offset=".48" stop-color="#dfcaa7"/>
+                <stop offset="1" stop-color="#f6e5d0"/>
+              </linearGradient>
+              <linearGradient id="castleGrass" x1="0" x2="0" y1="0" y2="1">
+                <stop stop-color="#dce4cb"/>
+                <stop offset="1" stop-color="#9caf91"/>
+              </linearGradient>
+              <clipPath id="castleSceneClip">
+                <path d="M18 666V330C18 145 184 0 450 0s432 145 432 330v336q0 70-70 70H88q-70 0-70-70Z"/>
+              </clipPath>
+              <filter id="castleShadow" x="-25%" y="-20%" width="150%" height="155%">
+                <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+                <feOffset dx="0" dy="12"/>
+                <feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer>
+                <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+              <filter id="castleSoftGlow" x="-70%" y="-70%" width="240%" height="240%">
+                <feGaussianBlur stdDeviation="10"/>
+              </filter>
+            </defs>
+
+            <g clip-path="url(#castleSceneClip)">
+            <rect width="900" height="760" fill="url(#castleSky)"/>
+            <ellipse cx="462" cy="324" rx="360" ry="286" fill="url(#castleAura)"/>
+            <g opacity=".82" fill="#fffdfd">
+              <path d="M18 219q19-39 60-13 25-42 58-9 47-5 41 35H29q-17 0-11-13Z"/>
+              <path d="M694 205q18-36 53-13 22-38 54-9 42-4 43 31H704q-17 0-10-9Z"/>
+            </g>
+            <g class="castle-cloud cloud-low" opacity=".58" fill="#fff9fc">
+              <path d="M72 313q10-24 35-13 17-28 41-8 32-2 31 25H80q-13 0-8-4Z"/>
+            </g>
+            <g class="castle-cloud cloud-high" opacity=".68" fill="#fffdfd">
+              <path d="M710 277q12-27 40-12 18-31 45-7 36-4 36 27H720q-14 0-10-8Z"/>
+            </g>
+            <path d="M0 543q124-73 252 5 102-92 224-3 116-84 235-6 97-53 189 14v207H0Z" fill="#d9d9e8" opacity=".55"/>
+            <path d="M0 590q123-63 249 0 103-59 212 0 132-69 255-2 93-36 184 3v169H0Z" fill="#c6d3bd" opacity=".55"/>
+            <path d="M0 616q154-48 293 3 154-59 297-3 166-48 310 9v135H0Z" fill="url(#castleGrass)"/>
+
+            <path d="M392 589h116l161 171H231Z" fill="url(#castlePath)" stroke="#d3b47e" stroke-width="4"/>
+            <path d="M408 602h84l119 158H289Z" fill="none" stroke="#fff4dd" stroke-width="5" opacity=".78"/>
+            <path d="M420 635h60m-80 39h100m-130 41h160" stroke="#c4a878" stroke-opacity=".48" stroke-width="3"/>
+            <ellipse cx="450" cy="615" rx="323" ry="38" fill="#725873" opacity=".17"/>
+
+            <g class="castle-architecture" filter="url(#castleShadow)">
+              <g class="castle-high-tower">
+                <path d="M378 436V193h144v243Z" fill="url(#castleStone)" stroke="#ab7187" stroke-width="4"/>
+                <path d="M363 198 450 47l87 151Z" fill="url(#castleRoof)" stroke="#9e6583" stroke-width="5" stroke-linejoin="round"/>
+                <path d="M380 186 450 65l70 121Z" fill="none" stroke="url(#castleGold)" stroke-width="4"/>
+                <path d="M394 199v225m112-225v225" stroke="#fff9ed" stroke-opacity=".76" stroke-width="5"/>
+                <path d="M390 223h120m-120 26h120m-120 26h120" stroke="#fff2e8" stroke-opacity=".3" stroke-width="3"/>
+                <path d="M420 160q30-42 60 0v67h-60z" fill="url(#castleWindow)" stroke="url(#castleGold)" stroke-width="5"/>
+                <path d="M450 160v67m-30-28h60" stroke="#b58b79" stroke-width="4"/>
+                <g class="castle-flag">
+                  <path d="M450 47V19" stroke="url(#castleGold)" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M450 18q26-17 39 1-17 16-39 1" fill="#d98fac" stroke="#a56d82" stroke-width="2"/>
+                </g>
+                <path d="M387 193h126" stroke="url(#castleGold)" stroke-width="7"/>
+              </g>
+
+              <g class="castle-side-towers">
+                <path d="M207 606V356h145v250Z" fill="url(#castleLightStone)" stroke="#a66e84" stroke-width="4"/>
+                <path d="M191 361 279 209l89 152Z" fill="url(#castleRoof)" stroke="#9b5b7d" stroke-width="5" stroke-linejoin="round"/>
+                <path d="m211 351 68-122 71 122" fill="none" stroke="url(#castleGold)" stroke-width="4"/>
+                <path d="M222 334 279 230l-22 111m94-7-72-104" fill="none" stroke="#f8dce2" stroke-opacity=".52" stroke-width="3"/>
+                <g class="castle-flag">
+                  <path d="M279 209v-25" stroke="url(#castleGold)" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M279 185q23-15 37 0-15 14-37 0" fill="#e6a3bd" stroke="#a56d82" stroke-width="2"/>
+                </g>
+                <path d="M222 378v212m115-212v212" stroke="#fff8ed" stroke-opacity=".75" stroke-width="5"/>
+                <path d="M229 359h100" stroke="url(#castleGold)" stroke-width="7"/>
+                <path d="M244 409q35-40 70 0v70h-70z" fill="url(#castleWindow)" stroke="url(#castleGold)" stroke-width="4"/>
+                <path d="M279 409v70m-35-32h70" stroke="#ad7d8b" stroke-width="3"/>
+                <path d="M248 518q31-34 62 0v68h-62z" fill="url(#castleWindow)" stroke="url(#castleGold)" stroke-width="4"/>
+                <path d="M279 518v68m-31-31h62" stroke="#ad7d8b" stroke-width="3"/>
+
+                <path d="M548 606V356h145v250Z" fill="url(#castleLightStone)" stroke="#a66e84" stroke-width="4"/>
+                <path d="m532 361 89-152 88 152Z" fill="url(#castleRoof)" stroke="#9b5b7d" stroke-width="5" stroke-linejoin="round"/>
+                <path d="m550 351 71-122 68 122" fill="none" stroke="url(#castleGold)" stroke-width="4"/>
+                <path d="M563 334 621 230l-22 111m94-7-72-104" fill="none" stroke="#f8dce2" stroke-opacity=".52" stroke-width="3"/>
+                <g class="castle-flag">
+                  <path d="M621 209v-25" stroke="url(#castleGold)" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M621 185q-23-15-37 0 15 14 37 0" fill="#e6a3bd" stroke="#a56d82" stroke-width="2"/>
+                </g>
+                <path d="M563 378v212m115-212v212" stroke="#fff8ed" stroke-opacity=".75" stroke-width="5"/>
+                <path d="M556 359h100" stroke="url(#castleGold)" stroke-width="7"/>
+                <path d="M586 409q35-40 70 0v70h-70z" fill="url(#castleWindow)" stroke="url(#castleGold)" stroke-width="4"/>
+                <path d="M621 409v70m-35-32h70" stroke="#ad7d8b" stroke-width="3"/>
+                <path d="M590 518q31-34 62 0v68h-62z" fill="url(#castleWindow)" stroke="url(#castleGold)" stroke-width="4"/>
+                <path d="M621 518v68m-31-31h62" stroke="#ad7d8b" stroke-width="3"/>
+              </g>
+
+              <g class="castle-wing-towers">
+                <path d="M125 604V414h91v190Z" fill="url(#castleStone)" stroke="#a56d83" stroke-width="4"/>
+                <path d="m112 420 59-111 58 111Z" fill="url(#castleRoof)" stroke="#9c6180" stroke-width="4"/>
+                <path d="m126 410 45-87 45 87" fill="none" stroke="url(#castleGold)" stroke-width="3"/>
+                <g class="castle-flag">
+                  <path d="M171 309v-20" stroke="url(#castleGold)" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M171 290q17-11 27 0-11 10-27 0" fill="#e6a3bd" stroke="#a56d82" stroke-width="1.5"/>
+                </g>
+                <path d="M140 437q31-32 62 0v57h-62z" fill="url(#castleWindow)" stroke="url(#castleGold)" stroke-width="4"/>
+                <path d="M171 437v57m-31-28h62" stroke="#ad7d8b" stroke-width="3"/>
+
+                <path d="M684 604V414h91v190Z" fill="url(#castleStone)" stroke="#a56d83" stroke-width="4"/>
+                <path d="m671 420 58-111 59 111Z" fill="url(#castleRoof)" stroke="#9c6180" stroke-width="4"/>
+                <path d="m684 410 45-87 45 87" fill="none" stroke="url(#castleGold)" stroke-width="3"/>
+                <g class="castle-flag">
+                  <path d="M729 309v-20" stroke="url(#castleGold)" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M729 290q-17-11-27 0 11 10 27 0" fill="#e6a3bd" stroke="#a56d82" stroke-width="1.5"/>
+                </g>
+                <path d="M698 437q31-32 62 0v57h-62z" fill="url(#castleWindow)" stroke="url(#castleGold)" stroke-width="4"/>
+                <path d="M729 437v57m-31-28h62" stroke="#ad7d8b" stroke-width="3"/>
+              </g>
+
+              <path d="M185 602V396q0-20 20-20h135v-35h220v35h135q20 0 20 20v206Z" fill="url(#castleStone)" stroke="#a56d83" stroke-width="5"/>
+              <path d="M292 604V368l158-92 158 92v236Z" fill="url(#castleLightStone)" stroke="#a56d83" stroke-width="5" stroke-linejoin="round"/>
+              <path d="m310 369 140-80 140 80" fill="none" stroke="url(#castleGold)" stroke-width="5" stroke-linejoin="round"/>
+              <path d="M306 399h288m-288 177h288" stroke="url(#castleGold)" stroke-width="5"/>
+              <path d="M320 412v148m260-148v148" stroke="#fffaf0" stroke-opacity=".72" stroke-width="5"/>
+              <path d="M200 390h118m264 0h118" stroke="url(#castleGold)" stroke-width="5"/>
+              <path d="M203 597h493" stroke="#a86e83" stroke-width="7"/>
+              <path d="M212 586h475" stroke="#fff7ed" stroke-opacity=".8" stroke-width="4"/>
+
+              <g class="castle-upper-window">
+                <path d="M399 344q51-62 102 0v78H399z" fill="url(#castleWindow)" stroke="url(#castleGold)" stroke-width="5"/>
+                <path d="M450 344v78m-51-37h102" stroke="#a8798b" stroke-width="4"/>
+                <path d="M384 431h132" stroke="url(#castleGold)" stroke-width="5"/>
+              </g>
+
+              <g class="castle-balcony" fill="none" stroke="url(#castleGold)" stroke-width="4">
+                <path d="M312 452h70v34h-70z"/>
+                <path d="M323 455v31m16-31v31m16-31v31m16-31v31M302 487h90"/>
+                <path d="M518 452h70v34h-70z"/>
+                <path d="M529 455v31m16-31v31m16-31v31m16-31v31m-82 1h90"/>
+              </g>
+
+              <g class="castle-balcony-flowers">
+                <path d="M322 451q3-18 17-21m14 21q-2-22 13-27m154 27q2-18 17-21m14 21q-2-22 13-27" fill="none" stroke="#668b69" stroke-width="3"/>
+                <g fill="#d986a7" stroke="#b56383" stroke-width="1.5">
+                  <circle cx="339" cy="430" r="6"/><circle cx="366" cy="424" r="6"/>
+                  <circle cx="535" cy="430" r="6"/><circle cx="562" cy="424" r="6"/>
+                </g>
+              </g>
+            </g>
+
+            <g class="castle-doorway">
+              <ellipse cx="450" cy="522" rx="92" ry="112" fill="#fff2cc" opacity=".56" filter="url(#castleSoftGlow)"/>
+              <path d="M376 612V508a74 74 0 0 1 148 0v104Z" fill="#81536f" stroke="url(#castleGold)" stroke-width="10"/>
+              <path d="M389 612V511a61 61 0 0 1 122 0v101Z" fill="#68445f" stroke="#fff0cb" stroke-width="3"/>
+              <g class="castle-gate-left">
+                <path d="M394 610V513a56 56 0 0 1 56-56v153Z" fill="url(#castleDoorPaint)" stroke="url(#castleGold)" stroke-width="4"/>
+                <path d="M405 600V516a45 45 0 0 1 39-46v130Z" fill="none" stroke="#fff1de" stroke-opacity=".8" stroke-width="3"/>
+                <path d="M414 594V519q0-32 31-40v115Z" fill="#d58aa2" fill-opacity=".4" stroke="#a3637d" stroke-width="2"/>
+                <circle cx="440" cy="536" r="4" fill="url(#castleGold)"/>
+                <path d="M427 490q12-15 24 0-12 15-24 0m12-5v12" fill="none" stroke="#fff0c5" stroke-width="2"/>
+              </g>
+              <g class="castle-gate-right">
+                <path d="M450 457a56 56 0 0 1 56 56v97H450Z" fill="url(#castleDoorPaint)" stroke="url(#castleGold)" stroke-width="4"/>
+                <path d="M456 470q31 8 39 46v84h-39Z" fill="none" stroke="#fff1de" stroke-opacity=".8" stroke-width="3"/>
+                <path d="M456 479q31 8 31 40v75h-31Z" fill="#d58aa2" fill-opacity=".4" stroke="#a3637d" stroke-width="2"/>
+                <circle cx="460" cy="536" r="4" fill="url(#castleGold)"/>
+                <path d="M473 490q12-15 24 0-12 15-24 0m12-5v12" fill="none" stroke="#fff0c5" stroke-width="2"/>
+              </g>
+              <path d="M450 459v151" stroke="#fff2d6" stroke-opacity=".78" stroke-width="3"/>
+              <path d="M389 612h122" stroke="url(#castleGold)" stroke-width="6"/>
+            </g>
+
+            <g class="castle-ornaments" fill="none" stroke="url(#castleGold)" stroke-linecap="round">
+              <path d="M450 307v22m-14-11h28" stroke-width="4"/>
+              <path d="M274 325v23m-12-11h24m-12-16 7 7-7 7-7-7z" stroke-width="3"/>
+              <path d="M626 325v23m-12-11h24m-12-16 7 7-7 7-7-7z" stroke-width="3"/>
+              <path d="M292 524q24-17 45 0m226 0q24-17 45 0" stroke-width="2"/>
+            </g>
+            <path d="M450 315q-9-10-18 0-4 9 18 23 22-14 18-23-9-10-18 0Z" fill="#d98ba5" stroke="url(#castleGold)" stroke-width="2"/>
+
+            <g class="castle-garden">
+              <path d="M0 641q109-75 217-5 60-37 124 11v113H0Zm900 0q-109-75-217-5-60-37-124 11v113h341Z" fill="#9caf91" opacity=".68"/>
+              <path d="M20 652q77-59 149-4 52-46 112 6M880 652q-77-59-149-4-52-46-112 6" fill="none" stroke="#668464" stroke-width="9" stroke-linecap="round"/>
+              <g class="garden-rose">
+                <path d="M77 668q5-42 22-67m-16 41q-23-3-31-23m35 8q18-15 28-30m-25 46q20 0 31 11" fill="none" stroke="#557c61" stroke-width="5" stroke-linecap="round"/>
+                <path d="M82 628q-19-20-10-32 15-6 19 14 9-21 22-15 6 14-14 26 24-3 24 12-15 10-34-5-4 22-18 17-8-13 11-27Z" fill="#d88aa6" stroke="#a85d7b" stroke-width="2"/>
+                <circle cx="94" cy="630" r="6" fill="#f3d795"/>
+              </g>
+              <g class="garden-rose">
+                <path d="M820 675q-5-45-21-66m14 41q23-3 31-23m-34 8q-19-15-29-30m25 46q-20 0-31 11" fill="none" stroke="#557c61" stroke-width="5" stroke-linecap="round"/>
+                <path d="M815 632q19-20 10-32-15-6-19 14-9-21-22-15-6 14 14 26-24-3-24 12 15 10 34-5 4 22 18 17 8-13-11-27Z" fill="#e69bb4" stroke="#a85d7b" stroke-width="2"/>
+                <circle cx="803" cy="634" r="6" fill="#f3d795"/>
+              </g>
+              <g fill="#f8dfe8" stroke="#b8838e" stroke-width="2">
+                <circle cx="160" cy="711" r="8"/><circle cx="184" cy="693" r="6"/><circle cx="214" cy="721" r="9"/>
+                <circle cx="704" cy="718" r="8"/><circle cx="733" cy="694" r="7"/><circle cx="760" cy="721" r="9"/>
+              </g>
+              <g fill="#e8c77d">
+                <circle cx="160" cy="711" r="3"/><circle cx="184" cy="693" r="2.5"/><circle cx="214" cy="721" r="3"/>
+                <circle cx="704" cy="718" r="3"/><circle cx="733" cy="694" r="2.5"/><circle cx="760" cy="721" r="3"/>
+              </g>
+            </g>
+
+            <g class="castle-climbing-roses" fill="none" stroke="#557c61" stroke-width="4" stroke-linecap="round">
+              <path d="M201 600q-23-29-7-54t-8-48 8-48"/>
+              <path d="M699 600q23-29 7-54t8-48-8-48"/>
+            </g>
+            <g fill="#d98da8" stroke="#a85d7b" stroke-width="2">
+              <circle cx="194" cy="545" r="8"/><circle cx="199" cy="502" r="7"/><circle cx="194" cy="458" r="8"/>
+              <circle cx="706" cy="545" r="8"/><circle cx="701" cy="502" r="7"/><circle cx="706" cy="458" r="8"/>
+            </g>
+
+            <g transform="translate(755 358)">
+              <g class="castle-butterfly">
+                <g class="butterfly-wings">
+                  <path class="butterfly-wing-left" d="M0 0q-8-25-24-17-12 14 20 25Z" fill="#f3c7db" stroke="#a75e85" stroke-width="2"/>
+                  <path class="butterfly-wing-right" d="M0 0q8-25 24-17 12 14-20 25Z" fill="#fff0d6" stroke="#b58460" stroke-width="2"/>
+                </g>
+                <path d="M0-5v17m-1-13-8-8m9 8 8-8" fill="none" stroke="#79536f" stroke-width="2" stroke-linecap="round"/>
+              </g>
+            </g>
+            <g transform="translate(136 370) scale(.72)">
+              <g class="castle-butterfly butterfly-second">
+                <g class="butterfly-wings">
+                  <path class="butterfly-wing-left" d="M0 0q-8-25-24-17-12 14 20 25Z" fill="#f6d8ae" stroke="#b88459" stroke-width="2"/>
+                  <path class="butterfly-wing-right" d="M0 0q8-25 24-17 12 14-20 25Z" fill="#f2cae1" stroke="#a75e85" stroke-width="2"/>
+                </g>
+                <path d="M0-5v17m-1-13-8-8m9 8 8-8" fill="none" stroke="#79536f" stroke-width="2" stroke-linecap="round"/>
+              </g>
+            </g>
+            <g class="castle-twinkles" fill="none" stroke="#fff5d8" stroke-width="2" opacity=".82">
+              <path d="M85 179v10m-5-5h10"/>
+              <path d="M785 487v10m-5-5h10"/>
+              <path d="M640 118v8m-4-4h8"/>
+            </g>
+            </g>
+          </svg>
+          <button class="castle-door-trigger" id="castleDoorTrigger" type="button" aria-label="Enter My Dream World" aria-haspopup="dialog" aria-controls="wardrobeExperience"></button>
+          <span class="castle-portal-glow" aria-hidden="true"></span>
+          <span class="castle-opening-sparkle opening-sparkle-one" aria-hidden="true">✧</span>
+          <span class="castle-opening-sparkle opening-sparkle-two" aria-hidden="true">✦</span>
+          <span class="castle-opening-sparkle opening-sparkle-three" aria-hidden="true">✧</span>
           <span class="scene-sparkle sparkle-one" aria-hidden="true">✧</span>
           <span class="scene-sparkle sparkle-two" aria-hidden="true">✦</span>
           <span class="scene-sparkle sparkle-three" aria-hidden="true">✧</span>
-
-          <div class="room-art" aria-hidden="true">
-            <div class="room-moulding"></div>
-            <div class="mannequin">
-              <span class="mannequin-head"></span>
-              <span class="mannequin-neck"></span>
-              <span class="mannequin-bodice"></span>
-              <span class="mannequin-stand"></span>
-              <span class="mannequin-base"></span>
-            </div>
-            <div class="wardrobe">
-              <span class="wardrobe-crown"></span>
-              <span class="wardrobe-top"></span>
-              <span class="wardrobe-door wardrobe-door-left">
-                <span class="door-panel"></span>
-                <span class="door-handle"></span>
-              </span>
-              <span class="wardrobe-door wardrobe-door-right">
-                <span class="door-panel"></span>
-                <span class="door-handle"></span>
-              </span>
-              <span class="wardrobe-feet"></span>
-            </div>
-            <div class="room-floor"></div>
-          </div>
-
+          <svg class="fairytale-butterfly butterfly-drift-one" viewBox="0 0 48 40" aria-hidden="true">
+            <g stroke="#9e5d7b" stroke-width="1.5" stroke-linejoin="round">
+              <path d="M23 20C17 3 5 3 4 13c-1 7 8 12 19 10Z" fill="#f2bfd2"/>
+              <path d="M23 22c-10-4-16 2-12 9 3 5 8 3 13-5Z" fill="#f8d8df"/>
+              <path d="M25 20C31 3 43 3 44 13c1 7-8 12-19 10Z" fill="#f7dfb4"/>
+              <path d="M25 22c10-4 16 2 12 9-3 5-8 3-13-5Z" fill="#eab0c6"/>
+            </g>
+            <path d="M24 17v12m-1-11c-2-5-5-6-7-7m8 7c2-5 5-6 7-7" fill="none" stroke="#806078" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <svg class="fairytale-butterfly butterfly-drift-two" viewBox="0 0 48 40" aria-hidden="true">
+            <g stroke="#9e5d7b" stroke-width="1.5" stroke-linejoin="round">
+              <path d="M23 20C17 3 5 3 4 13c-1 7 8 12 19 10Z" fill="#fff0d4"/>
+              <path d="M23 22c-10-4-16 2-12 9 3 5 8 3 13-5Z" fill="#dfadc5"/>
+              <path d="M25 20C31 3 43 3 44 13c1 7-8 12-19 10Z" fill="#f3c5d5"/>
+              <path d="M25 22c10-4 16 2 12 9-3 5-8 3-13-5Z" fill="#fff0d4"/>
+            </g>
+            <path d="M24 17v12m-1-11c-2-5-5-6-7-7m8 7c2-5 5-6 7-7" fill="none" stroke="#806078" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
           <p class="scene-caption">
             <span class="caption-rule"></span>
             Your story is waiting inside
@@ -666,13 +970,12 @@
               <p>I like listening to music while doing colorful makeup in front of the mirror, as well as playing with bugs or small animals that I find around me. Additionally, I enjoy eating McDonald's and following Pamela Reif’s Pilates videos at home. 😝💃🏼</p>
             </section>
 
-            <div class="completion-reward" id="completionReward" hidden>
-              <svg viewBox="0 0 48 48" aria-hidden="true">
-                <path d="m24 3 5.2 13.1L43 17l-10.6 8.1L36 39l-12-7.7L12 39l3.6-13.9L5 17l13.8-.9z" fill="#e6bd74" stroke="#a97a40" stroke-width="1.5" stroke-linejoin="round"/>
-                <path d="m19 23 3.5 3.5 7-8" fill="none" stroke="#fff9ef" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-              <p class="eyebrow">All stories discovered</p>
-              <p>You found every piece in the closet. Your surprise is unlocked!</p>
+            <div class="completion-reward" id="completionReward" aria-labelledby="completionHeading" hidden>
+              <p class="eyebrow">SIX LITTLE STORIES, ONE GIRL</p>
+              <h2 id="completionHeading">You've unlocked my world!</h2>
+              <p class="reward-message">Now you know a little more about me, my interests, my dreams, and all the little things that make me who I am.</p>
+              <p class="reward-thanks">Thanks for exploring my little world! 💗</p>
+              <p class="reward-signature">With love, Daniz ♡</p>
             </div>
           </aside>
         </div>

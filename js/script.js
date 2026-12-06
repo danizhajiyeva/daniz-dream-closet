@@ -1,4 +1,6 @@
 const enterButton = document.querySelector("#enterCloset");
+const castleDoorTrigger = document.querySelector("#castleDoorTrigger");
+const homeHero = document.querySelector(".hero");
 const experience = document.querySelector("#wardrobeExperience");
 const returnButton = document.querySelector("#returnHome");
 const doll = document.querySelector("#fashionDoll");
@@ -14,6 +16,8 @@ const celebrationConfetti = document.querySelector("#celebrationConfetti");
 
 const discoveredStories = new Set();
 let openingTimeout;
+let entranceTimeout;
+let entranceInProgress = false;
 let celebrationTriggered = false;
 
 function prefersReducedMotion() {
@@ -75,16 +79,39 @@ function resetExperience() {
   });
 }
 
-enterButton.addEventListener("click", () => {
-  if (experience.open) {
-    return;
-  }
-
-  resetExperience();
+function openWardrobeExperience() {
+  window.clearTimeout(entranceTimeout);
+  homeHero.classList.remove("is-castle-opening");
+  [enterButton, castleDoorTrigger].forEach((trigger) => {
+    trigger.removeAttribute("aria-disabled");
+  });
+  entranceInProgress = false;
   experience.showModal();
   document.body.classList.add("wardrobe-open");
   experience.classList.add("is-entering");
-});
+}
+
+function beginDreamWorldEntrance() {
+  if (experience.open || entranceInProgress) {
+    return;
+  }
+
+  entranceInProgress = true;
+  resetExperience();
+  [enterButton, castleDoorTrigger].forEach((trigger) => {
+    trigger.setAttribute("aria-disabled", "true");
+  });
+
+  if (prefersReducedMotion()) {
+    openWardrobeExperience();
+  } else {
+    homeHero.classList.add("is-castle-opening");
+    entranceTimeout = window.setTimeout(openWardrobeExperience, 780);
+  }
+}
+
+enterButton.addEventListener("click", beginDreamWorldEntrance);
+castleDoorTrigger.addEventListener("click", beginDreamWorldEntrance);
 
 returnButton.addEventListener("click", () => {
   experience.close();
@@ -106,7 +133,7 @@ doll.addEventListener("animationend", (event) => {
       button.tabIndex = 0;
     });
     itemButtons[0].focus({ preventScroll: true });
-  }, reducedMotion ? 0 : 1500);
+  }, reducedMotion ? 0 : 950);
 });
 
 itemButtons.forEach((button, index) => {
@@ -147,6 +174,12 @@ itemButtons.forEach((button, index) => {
 });
 
 experience.addEventListener("close", () => {
+  window.clearTimeout(entranceTimeout);
+  homeHero.classList.remove("is-castle-opening");
+  [enterButton, castleDoorTrigger].forEach((trigger) => {
+    trigger.removeAttribute("aria-disabled");
+  });
+  entranceInProgress = false;
   document.body.classList.remove("wardrobe-open");
   resetExperience();
   enterButton.focus();
