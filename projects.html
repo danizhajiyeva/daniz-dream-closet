@@ -6,6 +6,7 @@
     <meta name="description" content="A portfolio of Daniz's projects.">
     <title>Projects | Daniz's Dream Closet</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/gallery.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -30,38 +31,59 @@
       <section class="page-intro" aria-labelledby="projects-heading">
         <p class="eyebrow"><span aria-hidden="true">✦</span> Made with imagination</p>
         <h1 id="projects-heading">Little ideas,<br><em>beautifully made.</em></h1>
-        <p class="page-lead">
-          Project descriptions, photographs, and links will be added here.
-        </p>
       </section>
 
-      <section class="project-grid" aria-label="Project placeholders">
+      <section class="project-grid" aria-label="Daniz's projects">
         <article class="paper-card project-card">
-          <div class="project-image" role="img" aria-label="Placeholder for a project image">
-            <span>Project photograph placeholder</span>
+          <div class="project-gallery" role="group" aria-label="Construction of Logic Gates photo gallery" data-gallery data-project-title="Construction of Logic Gates" data-gallery-images="images/project1-1.jpg,images/project1-2.jpg">
+            <button class="gallery-arrow gallery-previous" type="button" data-gallery-previous aria-label="Previous Construction of Logic Gates photo">‹</button>
+            <button class="gallery-photo-button" type="button" data-gallery-open aria-label="Enlarge Construction of Logic Gates photo 1 of 2" aria-haspopup="dialog" aria-controls="photoLightbox">
+              <img src="images/project1-1.jpg" alt="Construction of Logic Gates, photo 1 of 2" data-gallery-image>
+            </button>
+            <button class="gallery-arrow gallery-next" type="button" data-gallery-next aria-label="Next Construction of Logic Gates photo">›</button>
+            <p class="gallery-counter" data-gallery-counter aria-live="polite">1/2</p>
           </div>
           <p class="eyebrow">Project 01</p>
           <h2>Construction of Logic Gates</h2>
-          <p class="project-placeholder">Project description placeholder</p>
-          <p class="project-link-placeholder">Project link placeholder</p>
+          <p class="project-description">We aimed to construct logic gates such as NOT, AND, and OR. To do this, we used transistors, resistors, a breadboard, LEDs, cables, and other electronic components. My role was specifically to construct the AND gate, which I successfully completed.🥸</p>
+          <a class="project-video-link" href="https://youtu.be/KhctQZy1UAA" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5a.75.75 0 0 1 1.14-.64l6.5 4a.75.75 0 0 1 0 1.28l-6.5 4A.75.75 0 0 1 5 11.5z"/></svg>
+            <span>Watch Project Video</span>
+          </a>
         </article>
         <article class="paper-card project-card">
-          <div class="project-image project-image-alt" role="img" aria-label="Placeholder for another project image">
-            <span>Project photograph placeholder</span>
+          <div class="project-gallery" role="group" aria-label="Hour of Code photo gallery" data-gallery data-project-title="Hour of Code" data-gallery-images="images/project2-1.jpg,images/project2-2.jpg,images/project2-3.jpg">
+            <button class="gallery-arrow gallery-previous" type="button" data-gallery-previous aria-label="Previous Hour of Code photo">‹</button>
+            <button class="gallery-photo-button" type="button" data-gallery-open aria-label="Enlarge Hour of Code photo 1 of 3" aria-haspopup="dialog" aria-controls="photoLightbox">
+              <img src="images/project2-1.jpg" alt="Hour of Code, photo 1 of 3" data-gallery-image>
+            </button>
+            <button class="gallery-arrow gallery-next" type="button" data-gallery-next aria-label="Next Hour of Code photo">›</button>
+            <p class="gallery-counter" data-gallery-counter aria-live="polite">1/3</p>
           </div>
           <p class="eyebrow">Project 02</p>
           <h2>Hour of Code</h2>
-          <p class="project-placeholder">Project description placeholder</p>
-          <p class="project-link-placeholder">Project link placeholder</p>
+          <p class="project-description">Our goal in this project was to introduce AI to children who had little knowledge about it and spark their interest in technology. To achieve this, we visited the “Ümid yeri” children's shelter in Binə, where we explained algorithms through interactive activities and mini-games. My role was to explain how commands work in Microsoft Bug Arena, buy small gifts for the children, and award them certificates at the end.💃🏼</p>
+          <a class="project-video-link" href="https://youtu.be/9oQDTc0QaIs" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5a.75.75 0 0 1 1.14-.64l6.5 4a.75.75 0 0 1 0 1.28l-6.5 4A.75.75 0 0 1 5 11.5z"/></svg>
+            <span>Watch Project Video</span>
+          </a>
         </article>
         <article class="paper-card project-card">
-          <div class="project-image project-image-gold" role="img" aria-label="Placeholder for a project photograph">
-            <span>Project photograph placeholder</span>
+          <div class="project-gallery" role="group" aria-label="Robotics photo gallery" data-gallery data-project-title="Robotics" data-gallery-images="images/project3-1.jpg,images/project3-2.jpg">
+            <button class="gallery-arrow gallery-previous" type="button" data-gallery-previous aria-label="Previous Robotics photo">‹</button>
+            <button class="gallery-photo-button" type="button" data-gallery-open aria-label="Enlarge Robotics photo 1 of 2" aria-haspopup="dialog" aria-controls="photoLightbox">
+              <img src="images/project3-1.jpg" alt="Robotics, photo 1 of 2" data-gallery-image>
+            </button>
+            <button class="gallery-arrow gallery-next" type="button" data-gallery-next aria-label="Next Robotics photo">›</button>
+            <p class="gallery-counter" data-gallery-counter aria-live="polite">1/2</p>
           </div>
           <p class="eyebrow">Project 03</p>
           <h2>Robotics</h2>
-          <p class="project-placeholder">Project description placeholder</p>
-          <p class="project-link-placeholder">Project link placeholder</p>
+          <p class="project-description">This project involved programming a robot to follow two specific paths: one rectangular and the other more complex. To ensure that the robot moved smoothly along both paths, we used AI to help us write the code. My role was to help find the most effective code to make the robot work properly.🤖🦾</p>
+          <a class="project-video-link" href="https://youtu.be/O4Ov0KWldIw" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5a.75.75 0 0 1 1.14-.64l6.5 4a.75.75 0 0 1 0 1.28l-6.5 4A.75.75 0 0 1 5 11.5z"/></svg>
+            <span>Watch Project Video</span>
+          </a>
         </article>
       </section>
     </main>
@@ -75,5 +97,15 @@
         <span>GitHub</span>
       </a>
     </footer>
+
+    <dialog class="photo-lightbox" id="photoLightbox" aria-labelledby="lightboxCaption">
+      <div class="lightbox-content">
+        <button class="lightbox-close" type="button" aria-label="Close enlarged photograph">×</button>
+        <figure>
+          <img class="lightbox-image" alt="" id="lightboxImage">
+          <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+      </div>
+    </dialog>
   </body>
 </html>

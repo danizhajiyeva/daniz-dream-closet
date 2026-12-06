@@ -735,6 +735,21 @@ p {
   background: rgb(255 250 245 / 35%);
 }
 
+.profile-photo-frame {
+  display: block;
+  overflow: hidden;
+  padding: 0.35rem;
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--cream);
+  object-fit: contain;
+  object-position: center;
+}
+
 .portrait-mark {
   display: grid;
   width: 4rem;
@@ -749,11 +764,14 @@ p {
 
 .project-grid {
   display: grid;
+  grid-auto-rows: 1fr;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(1.5rem, 4vw, 3rem);
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   padding: 1rem 1rem 1.5rem;
   transition:
     transform 200ms ease,
@@ -765,31 +783,165 @@ p {
   transform: translateY(-5px);
 }
 
-.project-image {
-  display: grid;
-  min-height: 15rem;
-  place-items: center;
+.project-gallery {
+  position: relative;
+  min-height: 14rem;
+  aspect-ratio: 4 / 3;
   margin-bottom: 1.4rem;
   border: 1px solid rgb(189 154 101 / 30%);
-  color: var(--deep-rose);
   background:
-    radial-gradient(ellipse at center, rgb(255 255 255 / 70%), transparent 55%),
+    radial-gradient(ellipse at center, rgb(255 255 255 / 76%), transparent 58%),
     linear-gradient(145deg, #f8e6eb, #efcbd9);
+}
+
+.gallery-photo-button {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 1rem 3.25rem 2rem;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.gallery-photo-button img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 200ms ease;
+}
+
+.gallery-photo-button:hover img {
+  transform: scale(1.025);
+}
+
+.gallery-photo-button:focus-visible,
+.gallery-arrow:focus-visible,
+.lightbox-close:focus-visible {
+  outline: 3px solid var(--barbie-pink);
+  outline-offset: -4px;
+}
+
+.gallery-arrow {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgb(189 154 101 / 72%);
+  border-radius: 50%;
+  color: var(--deep-rose);
+  background: rgb(255 250 245 / 92%);
+  box-shadow: 0 0.25rem 0.8rem rgb(74 37 52 / 14%);
+  font: 500 1.5rem/1 var(--serif);
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.gallery-arrow:hover {
+  color: #fffaf8;
+  background: var(--barbie-pink);
+}
+
+.gallery-previous {
+  left: 0.65rem;
+}
+
+.gallery-next {
+  right: 0.65rem;
+}
+
+.gallery-counter {
+  position: absolute;
+  z-index: 1;
+  bottom: 0.55rem;
+  left: 50%;
+  margin: 0;
+  padding: 0.15rem 0.65rem;
+  border: 1px solid rgb(189 154 101 / 44%);
+  border-radius: 999px;
+  color: var(--deep-rose);
+  background: rgb(255 250 245 / 92%);
+  font-size: 0.7rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+  transform: translateX(-50%);
+}
+
+.photo-lightbox {
+  width: min(94vw, 80rem);
+  height: min(92vh, 60rem);
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid rgb(189 154 101 / 72%);
+  color: var(--ink);
+  background: var(--cream);
+  box-shadow: 0 1.5rem 5rem rgb(30 12 22 / 35%);
+}
+
+.photo-lightbox::backdrop {
+  background: rgb(48 20 34 / 84%);
+  backdrop-filter: blur(6px);
+}
+
+.lightbox-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 3.25rem 1rem 1rem;
+}
+
+.lightbox-close {
+  position: absolute;
+  z-index: 1;
+  top: 0.65rem;
+  right: 0.65rem;
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  color: var(--deep-rose);
+  background: var(--cream);
+  font: 500 1.5rem/1 var(--sans);
+  cursor: pointer;
+}
+
+.lightbox-content figure {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 0.65rem;
+  margin: 0;
+}
+
+.lightbox-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+  object-position: center;
+}
+
+.lightbox-content figcaption {
+  color: var(--deep-rose);
   font-family: var(--serif);
-  font-size: 1.2rem;
-  font-style: italic;
-}
-
-.project-image-alt {
-  background:
-    radial-gradient(ellipse at center, rgb(255 255 255 / 70%), transparent 55%),
-    linear-gradient(145deg, #f8eddf, #eed9d4);
-}
-
-.project-image-gold {
-  background:
-    radial-gradient(ellipse at center, rgb(255 255 255 / 70%), transparent 55%),
-    linear-gradient(145deg, #f7e8d1, #eccbd4);
+  font-size: 0.95rem;
+  text-align: center;
 }
 
 .project-card .eyebrow {
@@ -801,18 +953,51 @@ p {
   font-size: 1.65rem;
 }
 
-.project-card .project-placeholder {
+.project-card .project-description {
   margin-bottom: 1rem;
   color: var(--muted);
   font-size: 0.92rem;
+  line-height: 1.75;
+  text-align: left;
 }
 
-.project-card .project-link-placeholder {
-  margin-bottom: 0;
-  padding-top: 0.75rem;
-  border-top: 1px solid rgb(189 154 101 / 30%);
+.project-video-link {
+  display: inline-flex;
+  min-height: 2.8rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 0.65rem 1rem;
+  border: 1px solid rgb(189 154 101 / 68%);
+  border-radius: 999px;
   color: var(--deep-rose);
-  font-size: 0.82rem;
+  background: #f9e4ec;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.project-video-link svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  fill: currentColor;
+}
+
+.project-video-link:hover {
+  background: #f4d5e1;
+  box-shadow: 0 0.45rem 1rem rgb(129 55 80 / 14%);
+  transform: translateY(-2px);
+}
+
+.project-video-link:focus-visible {
+  outline: 3px solid var(--barbie-pink);
+  outline-offset: 3px;
 }
 
 @keyframes rise-in {
@@ -962,8 +1147,17 @@ p {
     grid-template-columns: 1fr;
   }
 
-  .project-image {
+  .project-gallery {
     min-height: 12rem;
+  }
+
+  .photo-lightbox {
+    width: calc(100vw - 1rem);
+    height: calc(100vh - 1rem);
+  }
+
+  .lightbox-content {
+    padding: 3.25rem 0.5rem 0.75rem;
   }
 
   .site-footer {
