@@ -19,6 +19,7 @@ let openingTimeout;
 function resetExperience() {
   window.clearTimeout(openingTimeout);
   experience.classList.remove("is-entering");
+  experience.classList.remove("is-welcomed");
   wardrobe.classList.remove("is-open");
   stageInstruction.textContent = "Your wardrobe is opening...";
   storyCount.textContent = "0 of 6 stories discovered";
@@ -29,7 +30,8 @@ function resetExperience() {
   discoveredStories.clear();
 
   itemButtons.forEach((button) => {
-    button.disabled = true;
+    button.setAttribute("aria-disabled", "true");
+    button.tabIndex = -1;
   });
 
   collectedHearts.forEach((heart) => {
@@ -62,19 +64,25 @@ doll.addEventListener("animationend", (event) => {
   }
 
   wardrobe.classList.add("is-open");
+  experience.classList.add("is-welcomed");
   stageInstruction.textContent = "The wardrobe is open. Choose a piece to discover its story.";
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   openingTimeout = window.setTimeout(() => {
     itemButtons.forEach((button) => {
-      button.disabled = false;
+      button.setAttribute("aria-disabled", "false");
+      button.tabIndex = 0;
     });
     itemButtons[0].focus({ preventScroll: true });
-  }, reducedMotion ? 0 : 1000);
+  }, reducedMotion ? 0 : 1200);
 });
 
 itemButtons.forEach((button, index) => {
   button.addEventListener("click", () => {
+    if (button.getAttribute("aria-disabled") === "true") {
+      return;
+    }
+
     const storyKey = button.dataset.story;
     const selectedStory = storyPanels.find(
       (panel) => panel.dataset.storyContent === storyKey,
